@@ -1,0 +1,21 @@
+{
+  "asof": "2026-12-01",
+  "horizon_months": 6,
+  "forecast_window": [
+    "2026-12",
+    "2027-05"
+  ],
+  "open_deals_in_window": 347,
+  "win_rate_overall": 0.2671,
+  "win_rate_by_segment": {
+    "Enterprise": 0.2165,
+    "Mid-Market": 0.3083,
+    "SMB": 0.2646
+  },
+  "horizon_totals": {
+    "commit": 2248400,
+    "weighted": 5569580,
+    "best_case": 18181100,
+    "segment_calibrated": 4447879
+  }
+}

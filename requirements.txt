@@ -1,0 +1,10 @@
+pandas>=2.0
+numpy>=1.24
+
+# Optional: enables the LLM variance-memo path in src/memo.py. The project
+# runs fully without it (the deterministic template memo is the default).
+anthropic>=0.40
+
+# Optional: enables the Salesforce CRM data source (src/sources/salesforce.py).
+# The project runs fully without it (synthetic data is the default source).
+simple-salesforce>=1.12

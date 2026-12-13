@@ -1,0 +1,4 @@
+segment,budget_count,actual_count,budget_avg_size,actual_avg_size,budget_bookings,actual_bookings,variance,price_effect,volume_effect_incl_mix
+Enterprise,22.8,19,119952,119400,2729262,2268600,-460662,-10494,-450168
+Mid-Market,44.4,38,45473,45376,2020026,1724300,-295726,-3683,-292043
+SMB,63.9,57,10734,10700,686160,609900,-76260,-1930,-74330

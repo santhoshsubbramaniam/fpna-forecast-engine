@@ -1,0 +1,24 @@
+{
+  "asof": "2026-12-01",
+  "plan_growth_target": 0.15,
+  "trailing_window": [
+    "2026-06",
+    "2026-11"
+  ],
+  "budget_monthly_total": 905908,
+  "pvm_bridge": {
+    "budget_total": 5435448,
+    "actual_total": 4602800,
+    "price": -16107,
+    "volume": -708971,
+    "mix": -107570,
+    "total_variance": -832648
+  },
+  "forecast_horizon_vs_budget": {
+    "budget_total": 5435448,
+    "weighted_total": 5569580,
+    "calibrated_total": 4447879,
+    "gap_weighted_total": 134132,
+    "gap_calibrated_total": -987569
+  }
+}

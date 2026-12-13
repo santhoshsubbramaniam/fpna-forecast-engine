@@ -1,0 +1,801 @@
+deal_id,segment,product,region,owner,amount,stage,stage_probability,created_date,close_date,is_closed,is_won,weighted_value,close_month
+D100692,Mid-Market,Core Platform,EMEA,H. Patel,64300,Closed Lost,0.0,2025-12-07,2026-07-16,True,False,0,2026-07
+D100372,Mid-Market,Automation,EMEA,B. Chen,33300,Closed Lost,0.0,2025-12-07,2026-04-03,True,False,0,2026-04
+D100645,SMB,Automation,EMEA,D. Novak,13900,Qualification,0.25,2025-12-07,2027-03-22,False,False,3475,2027-03
+D100741,Enterprise,Analytics,North America,D. Novak,306800,Closed Lost,0.0,2025-12-07,2026-05-02,True,False,0,2026-05
+D100157,SMB,Analytics,North America,C. Okafor,8800,Closed Lost,0.0,2025-12-07,2026-06-07,True,False,0,2026-06
+D100532,Mid-Market,Analytics,EMEA,F. Lindqvist,34900,Closed Won,1.0,2025-12-09,2026-07-11,True,True,34900,2026-07
+D100722,Enterprise,Analytics,North America,H. Patel,156600,Closed Lost,0.0,2025-12-09,2026-04-28,True,False,0,2026-04
+D100422,Enterprise,Analytics,APAC,G. Mori,502400,Closed Lost,0.0,2025-12-10,2026-08-16,True,False,0,2026-08
+D100600,Mid-Market,Analytics,EMEA,H. Patel,39000,Closed Lost,0.0,2025-12-10,2026-07-02,True,False,0,2026-07
+D100459,SMB,Analytics,North America,F. Lindqvist,12300,Closed Lost,0.0,2025-12-10,2026-07-18,True,False,0,2026-07
+D100575,Mid-Market,Automation,EMEA,G. Mori,41900,Closed Won,1.0,2025-12-11,2026-06-16,True,True,41900,2026-06
+D100756,Mid-Market,Analytics,EMEA,E. Haddad,29100,Closed Lost,0.0,2025-12-11,2026-07-05,True,False,0,2026-07
+D100415,Mid-Market,Core Platform,North America,D. Novak,22400,Closed Lost,0.0,2025-12-12,2026-06-29,True,False,0,2026-06
+D100002,SMB,Automation,APAC,A. Rivera,9000,Closed Won,1.0,2025-12-13,2026-06-17,True,True,9000,2026-06
+D100612,SMB,Analytics,EMEA,G. Mori,13200,Closed Won,1.0,2025-12-14,2026-05-17,True,True,13200,2026-05
+D100084,Enterprise,Analytics,APAC,E. Haddad,222100,Closed Lost,0.0,2025-12-14,2026-11-09,True,False,0,2026-11
+D100192,Enterprise,Analytics,North America,F. Lindqvist,117100,Closed Lost,0.0,2025-12-16,2026-07-24,True,False,0,2026-07
+D100335,SMB,Core Platform,North America,D. Novak,6400,Closed Lost,0.0,2025-12-16,2026-08-30,True,False,0,2026-08
+D100644,SMB,Automation,North America,A. Rivera,9600,Closed Lost,0.0,2025-12-16,2026-08-08,True,False,0,2026-08
+D100679,Mid-Market,Automation,EMEA,A. Rivera,123100,Closed Lost,0.0,2025-12-16,2026-05-20,True,False,0,2026-05
+D100051,Enterprise,Core Platform,North America,D. Novak,284600,Closed Lost,0.0,2025-12-17,2026-08-28,True,False,0,2026-08
+D100552,Enterprise,Automation,APAC,A. Rivera,122400,Prospecting,0.1,2025-12-17,2027-01-27,False,False,12240,2027-01
+D100577,SMB,Analytics,North America,B. Chen,5900,Closed Lost,0.0,2025-12-17,2026-09-26,True,False,0,2026-09
+D100608,SMB,Core Platform,North America,G. Mori,10900,Closed Lost,0.0,2025-12-18,2026-04-10,True,False,0,2026-04
+D100489,SMB,Core Platform,North America,D. Novak,7400,Closed Lost,0.0,2025-12-18,2026-07-08,True,False,0,2026-07
+D100558,SMB,Automation,APAC,G. Mori,8500,Closed Won,1.0,2025-12-18,2026-06-10,True,True,8500,2026-06
+D100789,SMB,Automation,North America,E. Haddad,8600,Closed Lost,0.0,2025-12-19,2026-09-04,True,False,0,2026-09
+D100141,Mid-Market,Automation,APAC,G. Mori,75200,Closed Lost,0.0,2025-12-19,2026-09-15,True,False,0,2026-09
+D100322,Mid-Market,Automation,APAC,D. Novak,36100,Closed Lost,0.0,2025-12-19,2026-04-08,True,False,0,2026-04
+D100091,SMB,Automation,EMEA,A. Rivera,4300,Closed Lost,0.0,2025-12-21,2026-05-04,True,False,0,2026-05
+D100571,SMB,Automation,EMEA,A. Rivera,11400,Closed Won,1.0,2025-12-21,2026-09-05,True,True,11400,2026-09
+D100534,Enterprise,Analytics,APAC,A. Rivera,121100,Closed Lost,0.0,2025-12-22,2026-11-26,True,False,0,2026-11
+D100144,Mid-Market,Core Platform,APAC,B. Chen,39400,Closed Lost,0.0,2025-12-22,2026-10-20,True,False,0,2026-10
+D100309,Enterprise,Automation,EMEA,E. Haddad,94400,Closed Lost,0.0,2025-12-23,2026-05-28,True,False,0,2026-05
+D100023,SMB,Core Platform,EMEA,C. Okafor,6700,Closed Lost,0.0,2025-12-23,2026-09-04,True,False,0,2026-09
+D100108,Enterprise,Core Platform,North America,E. Haddad,112700,Closed Lost,0.0,2025-12-23,2026-10-30,True,False,0,2026-10
+D100747,Mid-Market,Automation,APAC,C. Okafor,54400,Closed Lost,0.0,2025-12-24,2026-08-27,True,False,0,2026-08
+D100087,Mid-Market,Analytics,North America,H. Patel,12700,Proposal,0.45,2025-12-24,2026-12-17,False,False,5715,2026-12
+D100056,Mid-Market,Automation,EMEA,G. Mori,53400,Closed Lost,0.0,2025-12-25,2026-04-20,True,False,0,2026-04
+D100032,Mid-Market,Core Platform,North America,C. Okafor,33000,Closed Lost,0.0,2025-12-26,2026-08-15,True,False,0,2026-08
+D100325,SMB,Core Platform,North America,D. Novak,4900,Closed Won,1.0,2025-12-26,2026-10-24,True,True,4900,2026-10
+D100211,SMB,Analytics,APAC,F. Lindqvist,13500,Closed Lost,0.0,2025-12-27,2026-10-30,True,False,0,2026-10
+D100151,SMB,Automation,APAC,E. Haddad,10000,Closed Lost,0.0,2025-12-27,2026-11-04,True,False,0,2026-11
+D100662,Enterprise,Core Platform,APAC,B. Chen,218600,Closed Lost,0.0,2025-12-28,2026-06-30,True,False,0,2026-06
+D100173,SMB,Analytics,APAC,C. Okafor,5500,Closed Lost,0.0,2025-12-29,2026-04-25,True,False,0,2026-04
+D100090,Enterprise,Automation,North America,F. Lindqvist,185200,Closed Lost,0.0,2025-12-29,2026-08-11,True,False,0,2026-08
+D100448,Enterprise,Automation,APAC,E. Haddad,161600,Closed Lost,0.0,2025-12-29,2026-11-26,True,False,0,2026-11
+D100463,Mid-Market,Automation,North America,F. Lindqvist,17600,Closed Lost,0.0,2025-12-29,2026-11-01,True,False,0,2026-11
+D100324,SMB,Analytics,EMEA,H. Patel,10200,Closed Won,1.0,2025-12-29,2026-05-06,True,True,10200,2026-05
+D100171,Mid-Market,Analytics,APAC,C. Okafor,42700,Closed Lost,0.0,2025-12-30,2026-11-06,True,False,0,2026-11
+D100759,Mid-Market,Core Platform,EMEA,F. Lindqvist,134400,Closed Won,1.0,2025-12-30,2026-11-21,True,True,134400,2026-11
+D100264,SMB,Automation,EMEA,E. Haddad,9100,Closed Lost,0.0,2025-12-30,2026-11-01,True,False,0,2026-11
+D100202,Mid-Market,Analytics,APAC,C. Okafor,45500,Closed Lost,0.0,2025-12-31,2026-06-01,True,False,0,2026-06
+D100604,SMB,Analytics,EMEA,B. Chen,7900,Closed Won,1.0,2025-12-31,2026-09-23,True,True,7900,2026-09
+D100507,SMB,Core Platform,North America,E. Haddad,10800,Closed Lost,0.0,2025-12-31,2026-10-28,True,False,0,2026-10
+D100341,SMB,Core Platform,North America,D. Novak,17100,Closed Lost,0.0,2026-01-02,2026-06-14,True,False,0,2026-06
+D100665,SMB,Core Platform,APAC,G. Mori,6700,Closed Lost,0.0,2026-01-02,2026-09-14,True,False,0,2026-09
+D100315,Mid-Market,Analytics,North America,C. Okafor,35200,Closed Won,1.0,2026-01-03,2026-05-19,True,True,35200,2026-05
+D100407,SMB,Core Platform,North America,B. Chen,6900,Closed Lost,0.0,2026-01-03,2026-09-14,True,False,0,2026-09
+D100162,Mid-Market,Core Platform,EMEA,E. Haddad,71500,Closed Lost,0.0,2026-01-04,2026-05-19,True,False,0,2026-05
+D100579,Mid-Market,Analytics,North America,C. Okafor,34000,Closed Won,1.0,2026-01-05,2026-09-27,True,True,34000,2026-09
+D100035,Enterprise,Analytics,North America,A. Rivera,130300,Closed Lost,0.0,2026-01-05,2026-08-30,True,False,0,2026-08
+D100582,Enterprise,Analytics,North America,B. Chen,102900,Closed Lost,0.0,2026-01-06,2026-07-21,True,False,0,2026-07
+D100778,SMB,Automation,EMEA,A. Rivera,8300,Closed Lost,0.0,2026-01-06,2026-10-09,True,False,0,2026-10
+D100305,Mid-Market,Core Platform,EMEA,G. Mori,25600,Closed Lost,0.0,2026-01-06,2026-05-25,True,False,0,2026-05
+D100719,SMB,Automation,APAC,B. Chen,10000,Closed Lost,0.0,2026-01-06,2026-11-14,True,False,0,2026-11
+D100505,SMB,Core Platform,APAC,D. Novak,17700,Closed Lost,0.0,2026-01-08,2026-07-06,True,False,0,2026-07
+D100357,SMB,Analytics,North America,C. Okafor,12500,Closed Lost,0.0,2026-01-09,2026-04-27,True,False,0,2026-04
+D100675,Mid-Market,Analytics,EMEA,C. Okafor,22500,Closed Lost,0.0,2026-01-10,2026-11-22,True,False,0,2026-11
+D100516,Mid-Market,Automation,North America,C. Okafor,68500,Closed Won,1.0,2026-01-10,2026-07-05,True,True,68500,2026-07
+D100414,Enterprise,Analytics,APAC,D. Novak,164300,Closed Won,1.0,2026-01-11,2026-04-27,True,True,164300,2026-04
+D100550,Mid-Market,Core Platform,EMEA,A. Rivera,43800,Closed Lost,0.0,2026-01-11,2026-09-20,True,False,0,2026-09
+D100465,SMB,Analytics,APAC,A. Rivera,7300,Closed Won,1.0,2026-01-11,2026-06-21,True,True,7300,2026-06
+D100228,SMB,Analytics,EMEA,C. Okafor,6200,Closed Won,1.0,2026-01-11,2026-07-21,True,True,6200,2026-07
+D100720,Mid-Market,Core Platform,North America,E. Haddad,61700,Qualification,0.25,2026-01-12,2027-01-08,False,False,15425,2027-01
+D100031,SMB,Automation,EMEA,E. Haddad,5800,Closed Won,1.0,2026-01-12,2026-11-10,True,True,5800,2026-11
+D100254,Mid-Market,Core Platform,North America,C. Okafor,54400,Closed Lost,0.0,2026-01-13,2026-09-21,True,False,0,2026-09
+D100291,Enterprise,Core Platform,APAC,H. Patel,43100,Closed Lost,0.0,2026-01-14,2026-10-02,True,False,0,2026-10
+D100580,Mid-Market,Automation,North America,B. Chen,35100,Closed Lost,0.0,2026-01-14,2026-07-09,True,False,0,2026-07
+D100250,SMB,Core Platform,APAC,D. Novak,4800,Closed Won,1.0,2026-01-15,2026-09-29,True,True,4800,2026-09
+D100696,SMB,Core Platform,EMEA,A. Rivera,10000,Closed Lost,0.0,2026-01-15,2026-04-29,True,False,0,2026-04
+D100777,Enterprise,Core Platform,APAC,F. Lindqvist,106700,Closed Won,1.0,2026-01-15,2026-09-22,True,True,106700,2026-09
+D100206,Enterprise,Core Platform,APAC,H. Patel,63400,Closed Lost,0.0,2026-01-16,2026-09-30,True,False,0,2026-09
+D100631,SMB,Core Platform,APAC,C. Okafor,5500,Closed Lost,0.0,2026-01-16,2026-06-02,True,False,0,2026-06
+D100676,SMB,Core Platform,North America,E. Haddad,8700,Closed Lost,0.0,2026-01-16,2026-09-06,True,False,0,2026-09
+D100635,Enterprise,Automation,North America,G. Mori,187900,Prospecting,0.1,2026-01-17,2027-04-30,False,False,18790,2027-04
+D100246,SMB,Analytics,APAC,C. Okafor,7000,Closed Lost,0.0,2026-01-18,2026-07-09,True,False,0,2026-07
+D100225,SMB,Automation,North America,B. Chen,7500,Closed Lost,0.0,2026-01-18,2026-11-10,True,False,0,2026-11
+D100040,Mid-Market,Automation,APAC,C. Okafor,49400,Closed Won,1.0,2026-01-18,2026-06-25,True,True,49400,2026-06
+D100436,Enterprise,Analytics,North America,F. Lindqvist,188300,Closed Lost,0.0,2026-01-18,2026-10-13,True,False,0,2026-10
+D100745,Mid-Market,Core Platform,APAC,C. Okafor,14500,Closed Lost,0.0,2026-01-18,2026-09-26,True,False,0,2026-09
+D100047,Mid-Market,Analytics,North America,B. Chen,30700,Closed Lost,0.0,2026-01-19,2026-05-09,True,False,0,2026-05
+D100359,SMB,Core Platform,APAC,H. Patel,15200,Closed Lost,0.0,2026-01-19,2026-06-17,True,False,0,2026-06
+D100439,SMB,Analytics,EMEA,C. Okafor,12000,Closed Lost,0.0,2026-01-19,2026-09-26,True,False,0,2026-09
+D100405,SMB,Core Platform,North America,H. Patel,8900,Closed Lost,0.0,2026-01-19,2026-07-09,True,False,0,2026-07
+D100330,SMB,Core Platform,North America,B. Chen,13300,Closed Lost,0.0,2026-01-19,2026-05-24,True,False,0,2026-05
+D100366,SMB,Analytics,North America,B. Chen,7900,Closed Won,1.0,2026-01-20,2026-09-16,True,True,7900,2026-09
+D100404,SMB,Automation,North America,C. Okafor,8800,Prospecting,0.1,2026-01-21,2027-02-04,False,False,880,2027-02
+D100743,Enterprise,Automation,North America,C. Okafor,135200,Closed Won,1.0,2026-01-22,2026-08-14,True,True,135200,2026-08
+D100156,Mid-Market,Analytics,EMEA,F. Lindqvist,67800,Closed Lost,0.0,2026-01-22,2026-11-10,True,False,0,2026-11
+D100294,SMB,Core Platform,North America,H. Patel,21600,Closed Won,1.0,2026-01-23,2026-10-24,True,True,21600,2026-10
+D100184,SMB,Automation,APAC,A. Rivera,3900,Closed Lost,0.0,2026-01-23,2026-05-27,True,False,0,2026-05
+D100593,SMB,Core Platform,EMEA,F. Lindqvist,7400,Qualification,0.25,2026-01-23,2027-02-20,False,False,1850,2027-02
+D100313,Mid-Market,Automation,EMEA,A. Rivera,74900,Closed Won,1.0,2026-01-24,2026-05-06,True,True,74900,2026-05
+D100146,Mid-Market,Automation,North America,D. Novak,43600,Qualification,0.25,2026-01-25,2027-02-01,False,False,10900,2027-02
+D100340,Enterprise,Core Platform,APAC,A. Rivera,87400,Closed Lost,0.0,2026-01-25,2026-08-20,True,False,0,2026-08
+D100276,Mid-Market,Core Platform,North America,A. Rivera,26600,Closed Lost,0.0,2026-01-25,2026-05-19,True,False,0,2026-05
+D100270,Enterprise,Core Platform,APAC,G. Mori,54300,Closed Lost,0.0,2026-01-25,2026-06-25,True,False,0,2026-06
+D100651,SMB,Analytics,APAC,H. Patel,6700,Closed Lost,0.0,2026-01-25,2026-05-29,True,False,0,2026-05
+D100683,Mid-Market,Automation,EMEA,A. Rivera,23500,Prospecting,0.1,2026-01-26,2027-03-19,False,False,2350,2027-03
+D100391,Enterprise,Analytics,North America,G. Mori,69900,Closed Won,1.0,2026-01-26,2026-07-04,True,True,69900,2026-07
+D100535,Mid-Market,Automation,EMEA,E. Haddad,30000,Closed Won,1.0,2026-01-27,2026-05-27,True,True,30000,2026-05
+D100295,SMB,Automation,EMEA,H. Patel,18300,Closed Lost,0.0,2026-01-28,2026-09-30,True,False,0,2026-09
+D100549,Mid-Market,Automation,North America,G. Mori,38700,Closed Lost,0.0,2026-01-28,2026-07-17,True,False,0,2026-07
+D100649,Enterprise,Analytics,EMEA,C. Okafor,78900,Closed Lost,0.0,2026-01-29,2026-06-16,True,False,0,2026-06
+D100350,SMB,Automation,North America,E. Haddad,8500,Closed Won,1.0,2026-01-29,2026-10-07,True,True,8500,2026-10
+D100389,SMB,Automation,North America,E. Haddad,9100,Closed Lost,0.0,2026-01-29,2026-06-03,True,False,0,2026-06
+D100342,SMB,Automation,North America,D. Novak,7500,Closed Lost,0.0,2026-01-29,2026-06-26,True,False,0,2026-06
+D100584,SMB,Analytics,North America,E. Haddad,8700,Closed Lost,0.0,2026-01-30,2026-08-05,True,False,0,2026-08
+D100205,Mid-Market,Core Platform,North America,G. Mori,51400,Closed Lost,0.0,2026-01-30,2026-08-26,True,False,0,2026-08
+D100201,SMB,Analytics,North America,F. Lindqvist,6200,Closed Lost,0.0,2026-01-31,2026-08-22,True,False,0,2026-08
+D100594,Enterprise,Analytics,APAC,E. Haddad,117700,Closed Lost,0.0,2026-02-01,2026-09-07,True,False,0,2026-09
+D100786,SMB,Automation,North America,E. Haddad,10600,Closed Won,1.0,2026-02-02,2026-08-18,True,True,10600,2026-08
+D100078,SMB,Automation,APAC,B. Chen,5700,Closed Lost,0.0,2026-02-02,2026-11-06,True,False,0,2026-11
+D100515,Enterprise,Core Platform,EMEA,G. Mori,78400,Closed Lost,0.0,2026-02-03,2026-06-24,True,False,0,2026-06
+D100607,Enterprise,Automation,North America,D. Novak,113600,Closed Won,1.0,2026-02-03,2026-08-03,True,True,113600,2026-08
+D100687,SMB,Automation,North America,C. Okafor,12700,Closed Lost,0.0,2026-02-03,2026-06-24,True,False,0,2026-06
+D100120,SMB,Core Platform,North America,F. Lindqvist,11700,Closed Lost,0.0,2026-02-03,2026-08-24,True,False,0,2026-08
+D100353,SMB,Analytics,North America,D. Novak,18500,Closed Lost,0.0,2026-02-04,2026-06-09,True,False,0,2026-06
+D100797,Enterprise,Core Platform,North America,A. Rivera,115500,Closed Won,1.0,2026-02-04,2026-09-29,True,True,115500,2026-09
+D100242,Mid-Market,Automation,North America,G. Mori,72900,Closed Lost,0.0,2026-02-06,2026-08-23,True,False,0,2026-08
+D100503,Mid-Market,Core Platform,EMEA,G. Mori,59200,Closed Lost,0.0,2026-02-07,2026-08-23,True,False,0,2026-08
+D100101,SMB,Core Platform,EMEA,H. Patel,13900,Qualification,0.25,2026-02-09,2027-03-03,False,False,3475,2027-03
+D100233,SMB,Core Platform,North America,C. Okafor,8600,Closed Lost,0.0,2026-02-09,2026-10-05,True,False,0,2026-10
+D100409,SMB,Analytics,North America,C. Okafor,9500,Closed Lost,0.0,2026-02-09,2026-08-27,True,False,0,2026-08
+D100703,SMB,Automation,North America,G. Mori,12800,Qualification,0.25,2026-02-09,2027-03-03,False,False,3200,2027-03
+D100449,SMB,Analytics,APAC,H. Patel,5200,Closed Lost,0.0,2026-02-09,2026-11-08,True,False,0,2026-11
+D100360,SMB,Automation,APAC,A. Rivera,5300,Closed Lost,0.0,2026-02-11,2026-07-12,True,False,0,2026-07
+D100541,SMB,Automation,North America,F. Lindqvist,9600,Closed Lost,0.0,2026-02-11,2026-11-21,True,False,0,2026-11
+D100490,SMB,Automation,EMEA,B. Chen,9500,Closed Lost,0.0,2026-02-11,2026-06-10,True,False,0,2026-06
+D100681,Mid-Market,Analytics,EMEA,B. Chen,72200,Closed Won,1.0,2026-02-12,2026-07-22,True,True,72200,2026-07
+D100361,Enterprise,Automation,EMEA,G. Mori,52000,Closed Lost,0.0,2026-02-12,2026-06-30,True,False,0,2026-06
+D100452,SMB,Analytics,North America,D. Novak,13000,Closed Lost,0.0,2026-02-12,2026-10-29,True,False,0,2026-10
+D100626,SMB,Automation,EMEA,A. Rivera,4100,Closed Lost,0.0,2026-02-12,2026-08-12,True,False,0,2026-08
+D100588,Enterprise,Analytics,APAC,E. Haddad,73900,Closed Lost,0.0,2026-02-13,2026-09-28,True,False,0,2026-09
+D100064,SMB,Analytics,EMEA,G. Mori,12600,Closed Lost,0.0,2026-02-13,2026-07-03,True,False,0,2026-07
+D100565,SMB,Automation,North America,C. Okafor,7600,Closed Won,1.0,2026-02-13,2026-06-19,True,True,7600,2026-06
+D100502,SMB,Core Platform,North America,H. Patel,5200,Closed Lost,0.0,2026-02-14,2026-10-23,True,False,0,2026-10
+D100172,Mid-Market,Analytics,North America,E. Haddad,45300,Closed Won,1.0,2026-02-14,2026-09-27,True,True,45300,2026-09
+D100226,Enterprise,Core Platform,North America,D. Novak,93900,Closed Lost,0.0,2026-02-14,2026-09-22,True,False,0,2026-09
+D100001,Mid-Market,Automation,EMEA,G. Mori,29900,Qualification,0.25,2026-02-14,2027-02-20,False,False,7475,2027-02
+D100735,SMB,Analytics,North America,D. Novak,8800,Closed Lost,0.0,2026-02-14,2026-10-31,True,False,0,2026-10
+D100061,Mid-Market,Analytics,North America,A. Rivera,35200,Closed Lost,0.0,2026-02-15,2026-05-27,True,False,0,2026-05
+D100731,Enterprise,Automation,EMEA,F. Lindqvist,146200,Qualification,0.25,2026-02-15,2027-03-19,False,False,36550,2027-03
+D100045,SMB,Core Platform,North America,A. Rivera,10200,Closed Lost,0.0,2026-02-16,2026-10-28,True,False,0,2026-10
+D100197,SMB,Core Platform,APAC,A. Rivera,5000,Closed Lost,0.0,2026-02-16,2026-10-10,True,False,0,2026-10
+D100721,Mid-Market,Core Platform,North America,G. Mori,19800,Closed Lost,0.0,2026-02-16,2026-11-29,True,False,0,2026-11
+D100598,SMB,Analytics,EMEA,H. Patel,7800,Closed Lost,0.0,2026-02-17,2026-11-27,True,False,0,2026-11
+D100661,SMB,Automation,APAC,E. Haddad,16400,Prospecting,0.1,2026-02-17,2027-01-30,False,False,1640,2027-01
+D100194,Enterprise,Analytics,APAC,E. Haddad,40800,Prospecting,0.1,2026-02-17,2027-05-26,False,False,4080,2027-05
+D100243,Mid-Market,Automation,North America,A. Rivera,34500,Closed Lost,0.0,2026-02-18,2026-10-20,True,False,0,2026-10
+D100621,Mid-Market,Core Platform,North America,H. Patel,68600,Negotiation,0.7,2026-02-18,2027-01-04,False,False,48020,2027-01
+D100469,Mid-Market,Analytics,APAC,F. Lindqvist,29100,Closed Lost,0.0,2026-02-19,2026-05-16,True,False,0,2026-05
+D100481,Mid-Market,Core Platform,APAC,C. Okafor,28500,Closed Lost,0.0,2026-02-19,2026-06-29,True,False,0,2026-06
+D100488,SMB,Core Platform,EMEA,F. Lindqvist,7700,Closed Lost,0.0,2026-02-19,2026-09-19,True,False,0,2026-09
+D100494,SMB,Core Platform,EMEA,C. Okafor,6800,Closed Lost,0.0,2026-02-19,2026-08-20,True,False,0,2026-08
+D100713,SMB,Core Platform,EMEA,D. Novak,10500,Closed Won,1.0,2026-02-19,2026-09-04,True,True,10500,2026-09
+D100370,SMB,Automation,North America,E. Haddad,5700,Closed Won,1.0,2026-02-20,2026-06-14,True,True,5700,2026-06
+D100526,SMB,Core Platform,North America,A. Rivera,6200,Closed Lost,0.0,2026-02-20,2026-09-20,True,False,0,2026-09
+D100188,SMB,Analytics,APAC,A. Rivera,5600,Closed Lost,0.0,2026-02-20,2026-06-01,True,False,0,2026-06
+D100473,Enterprise,Analytics,North America,B. Chen,60000,Closed Lost,0.0,2026-02-20,2026-08-01,True,False,0,2026-08
+D100385,SMB,Automation,APAC,F. Lindqvist,8900,Closed Lost,0.0,2026-02-21,2026-05-31,True,False,0,2026-05
+D100000,SMB,Core Platform,EMEA,C. Okafor,9400,Closed Lost,0.0,2026-02-21,2026-08-24,True,False,0,2026-08
+D100036,Enterprise,Core Platform,North America,F. Lindqvist,143400,Prospecting,0.1,2026-02-21,2027-05-08,False,False,14340,2027-05
+D100176,Mid-Market,Core Platform,EMEA,C. Okafor,59200,Closed Lost,0.0,2026-02-22,2026-11-24,True,False,0,2026-11
+D100682,Enterprise,Core Platform,North America,F. Lindqvist,236300,Closed Lost,0.0,2026-02-22,2026-11-13,True,False,0,2026-11
+D100461,Enterprise,Analytics,EMEA,C. Okafor,86100,Closed Won,1.0,2026-02-23,2026-05-22,True,True,86100,2026-05
+D100727,Enterprise,Core Platform,EMEA,H. Patel,277100,Closed Lost,0.0,2026-02-24,2026-11-24,True,False,0,2026-11
+D100247,Mid-Market,Analytics,EMEA,B. Chen,39900,Closed Won,1.0,2026-02-26,2026-08-08,True,True,39900,2026-08
+D100760,SMB,Analytics,EMEA,H. Patel,9200,Proposal,0.45,2026-02-26,2027-01-05,False,False,4140,2027-01
+D100711,SMB,Core Platform,North America,G. Mori,6200,Closed Won,1.0,2026-03-01,2026-06-08,True,True,6200,2026-06
+D100589,Enterprise,Analytics,North America,C. Okafor,135200,Closed Won,1.0,2026-03-01,2026-09-07,True,True,135200,2026-09
+D100432,SMB,Core Platform,EMEA,H. Patel,18400,Proposal,0.45,2026-03-02,2027-02-07,False,False,8280,2027-02
+D100691,SMB,Core Platform,EMEA,A. Rivera,5000,Prospecting,0.1,2026-03-02,2027-02-02,False,False,500,2027-02
+D100085,Enterprise,Analytics,APAC,F. Lindqvist,97000,Qualification,0.25,2026-03-02,2027-01-01,False,False,24250,2027-01
+D100143,SMB,Core Platform,EMEA,D. Novak,17100,Closed Lost,0.0,2026-03-04,2026-07-01,True,False,0,2026-07
+D100445,SMB,Automation,North America,D. Novak,26400,Closed Lost,0.0,2026-03-04,2026-10-28,True,False,0,2026-10
+D100545,Mid-Market,Analytics,EMEA,G. Mori,58000,Proposal,0.45,2026-03-04,2026-12-26,False,False,26100,2026-12
+D100581,Mid-Market,Core Platform,EMEA,H. Patel,51300,Closed Lost,0.0,2026-03-05,2026-07-17,True,False,0,2026-07
+D100479,Mid-Market,Core Platform,EMEA,E. Haddad,50900,Proposal,0.45,2026-03-06,2027-02-07,False,False,22905,2027-02
+D100521,Mid-Market,Automation,North America,F. Lindqvist,13900,Closed Lost,0.0,2026-03-07,2026-09-17,True,False,0,2026-09
+D100418,Enterprise,Automation,APAC,F. Lindqvist,180200,Prospecting,0.1,2026-03-07,2027-01-30,False,False,18020,2027-01
+D100544,Enterprise,Analytics,EMEA,D. Novak,143700,Closed Lost,0.0,2026-03-07,2026-08-07,True,False,0,2026-08
+D100726,Mid-Market,Analytics,North America,A. Rivera,49500,Closed Won,1.0,2026-03-08,2026-07-18,True,True,49500,2026-07
+D100525,Mid-Market,Core Platform,North America,D. Novak,19000,Closed Won,1.0,2026-03-08,2026-09-05,True,True,19000,2026-09
+D100707,SMB,Core Platform,North America,E. Haddad,6700,Closed Won,1.0,2026-03-08,2026-06-07,True,True,6700,2026-06
+D100744,Mid-Market,Analytics,APAC,F. Lindqvist,25400,Closed Lost,0.0,2026-03-09,2026-09-04,True,False,0,2026-09
+D100562,SMB,Analytics,North America,A. Rivera,6000,Closed Won,1.0,2026-03-09,2026-07-28,True,True,6000,2026-07
+D100232,SMB,Analytics,North America,E. Haddad,10900,Closed Won,1.0,2026-03-09,2026-08-31,True,True,10900,2026-08
+D100339,SMB,Core Platform,North America,E. Haddad,4100,Closed Lost,0.0,2026-03-10,2026-06-17,True,False,0,2026-06
+D100183,Mid-Market,Automation,APAC,G. Mori,72900,Negotiation,0.7,2026-03-11,2026-12-18,False,False,51030,2026-12
+D100632,Enterprise,Automation,North America,C. Okafor,256000,Closed Lost,0.0,2026-03-13,2026-06-26,True,False,0,2026-06
+D100478,SMB,Core Platform,APAC,G. Mori,12600,Closed Lost,0.0,2026-03-13,2026-08-18,True,False,0,2026-08
+D100794,Enterprise,Analytics,North America,D. Novak,339900,Closed Won,1.0,2026-03-14,2026-08-18,True,True,339900,2026-08
+D100706,SMB,Core Platform,North America,D. Novak,12600,Proposal,0.45,2026-03-14,2027-01-24,False,False,5670,2027-01
+D100344,SMB,Analytics,North America,C. Okafor,18800,Closed Lost,0.0,2026-03-14,2026-10-24,True,False,0,2026-10
+D100134,SMB,Automation,APAC,H. Patel,6800,Closed Lost,0.0,2026-03-14,2026-11-13,True,False,0,2026-11
+D100300,SMB,Analytics,EMEA,C. Okafor,10000,Closed Lost,0.0,2026-03-15,2026-06-23,True,False,0,2026-06
+D100410,SMB,Analytics,North America,A. Rivera,10400,Closed Lost,0.0,2026-03-15,2026-10-30,True,False,0,2026-10
+D100717,Enterprise,Analytics,EMEA,H. Patel,209000,Closed Lost,0.0,2026-03-16,2026-11-11,True,False,0,2026-11
+D100368,Mid-Market,Automation,North America,H. Patel,22300,Closed Lost,0.0,2026-03-16,2026-10-06,True,False,0,2026-10
+D100133,Mid-Market,Automation,APAC,E. Haddad,45500,Prospecting,0.1,2026-03-17,2027-04-13,False,False,4550,2027-04
+D100028,Enterprise,Analytics,APAC,F. Lindqvist,36100,Closed Lost,0.0,2026-03-18,2026-09-07,True,False,0,2026-09
+D100159,SMB,Analytics,North America,A. Rivera,7700,Closed Lost,0.0,2026-03-18,2026-11-10,True,False,0,2026-11
+D100543,SMB,Analytics,APAC,E. Haddad,6200,Closed Won,1.0,2026-03-18,2026-10-19,True,True,6200,2026-10
+D100559,Mid-Market,Analytics,APAC,F. Lindqvist,54700,Negotiation,0.7,2026-03-18,2027-01-12,False,False,38290,2027-01
+D100386,SMB,Automation,North America,C. Okafor,10300,Closed Lost,0.0,2026-03-19,2026-10-02,True,False,0,2026-10
+D100624,SMB,Analytics,EMEA,D. Novak,9000,Prospecting,0.1,2026-03-20,2027-04-18,False,False,900,2027-04
+D100034,Mid-Market,Analytics,North America,D. Novak,23400,Closed Lost,0.0,2026-03-20,2026-06-15,True,False,0,2026-06
+D100671,SMB,Core Platform,North America,F. Lindqvist,5700,Closed Lost,0.0,2026-03-21,2026-10-24,True,False,0,2026-10
+D100097,Enterprise,Core Platform,North America,B. Chen,65500,Prospecting,0.1,2026-03-21,2027-04-20,False,False,6550,2027-04
+D100573,SMB,Automation,APAC,H. Patel,13400,Closed Lost,0.0,2026-03-22,2026-09-29,True,False,0,2026-09
+D100195,Enterprise,Core Platform,North America,D. Novak,176900,Qualification,0.25,2026-03-22,2027-02-13,False,False,44225,2027-02
+D100619,Enterprise,Core Platform,EMEA,H. Patel,127300,Prospecting,0.1,2026-03-23,2027-03-27,False,False,12730,2027-03
+D100099,SMB,Automation,North America,C. Okafor,6000,Negotiation,0.7,2026-03-23,2026-12-20,False,False,4200,2026-12
+D100513,Mid-Market,Automation,APAC,H. Patel,15000,Closed Lost,0.0,2026-03-23,2026-10-26,True,False,0,2026-10
+D100444,Mid-Market,Core Platform,North America,F. Lindqvist,25400,Closed Lost,0.0,2026-03-25,2026-07-05,True,False,0,2026-07
+D100238,Enterprise,Core Platform,APAC,G. Mori,81800,Closed Won,1.0,2026-03-25,2026-09-06,True,True,81800,2026-09
+D100333,SMB,Automation,EMEA,H. Patel,14500,Closed Won,1.0,2026-03-25,2026-11-10,True,True,14500,2026-11
+D100519,SMB,Automation,APAC,D. Novak,9100,Closed Lost,0.0,2026-03-25,2026-06-28,True,False,0,2026-06
+D100781,SMB,Analytics,North America,E. Haddad,8100,Prospecting,0.1,2026-03-26,2027-02-26,False,False,810,2027-02
+D100073,Mid-Market,Automation,EMEA,H. Patel,46200,Closed Lost,0.0,2026-03-26,2026-07-18,True,False,0,2026-07
+D100451,SMB,Core Platform,North America,C. Okafor,25700,Closed Won,1.0,2026-03-27,2026-11-09,True,True,25700,2026-11
+D100406,Mid-Market,Analytics,APAC,C. Okafor,41200,Closed Lost,0.0,2026-03-27,2026-07-07,True,False,0,2026-07
+D100347,Mid-Market,Automation,EMEA,B. Chen,50200,Closed Won,1.0,2026-03-27,2026-07-30,True,True,50200,2026-07
+D100283,Mid-Market,Automation,North America,D. Novak,25600,Closed Won,1.0,2026-03-27,2026-10-30,True,True,25600,2026-10
+D100214,SMB,Automation,North America,F. Lindqvist,15000,Closed Won,1.0,2026-03-27,2026-11-09,True,True,15000,2026-11
+D100096,Mid-Market,Analytics,North America,E. Haddad,73800,Closed Lost,0.0,2026-03-28,2026-10-02,True,False,0,2026-10
+D100280,Enterprise,Analytics,North America,D. Novak,79700,Closed Lost,0.0,2026-03-28,2026-06-14,True,False,0,2026-06
+D100500,SMB,Automation,APAC,F. Lindqvist,10700,Closed Lost,0.0,2026-03-28,2026-06-12,True,False,0,2026-06
+D100321,Mid-Market,Analytics,EMEA,D. Novak,35000,Closed Lost,0.0,2026-03-30,2026-11-04,True,False,0,2026-11
+D100567,Enterprise,Automation,North America,F. Lindqvist,182500,Closed Lost,0.0,2026-03-31,2026-08-27,True,False,0,2026-08
+D100750,Mid-Market,Analytics,APAC,A. Rivera,52900,Closed Won,1.0,2026-03-31,2026-11-07,True,True,52900,2026-11
+D100443,Enterprise,Automation,North America,D. Novak,96100,Prospecting,0.1,2026-04-01,2027-04-12,False,False,9610,2027-04
+D100267,Enterprise,Automation,North America,H. Patel,73100,Closed Lost,0.0,2026-04-01,2026-07-17,True,False,0,2026-07
+D100602,SMB,Core Platform,North America,C. Okafor,27400,Closed Lost,0.0,2026-04-01,2026-08-24,True,False,0,2026-08
+D100003,SMB,Core Platform,EMEA,D. Novak,8800,Closed Won,1.0,2026-04-02,2026-07-05,True,True,8800,2026-07
+D100523,SMB,Analytics,EMEA,H. Patel,4900,Closed Lost,0.0,2026-04-02,2026-08-16,True,False,0,2026-08
+D100402,SMB,Analytics,EMEA,D. Novak,14300,Closed Lost,0.0,2026-04-02,2026-11-25,True,False,0,2026-11
+D100058,Enterprise,Automation,EMEA,B. Chen,69300,Closed Won,1.0,2026-04-03,2026-08-24,True,True,69300,2026-08
+D100241,SMB,Core Platform,North America,C. Okafor,9300,Closed Lost,0.0,2026-04-04,2026-10-14,True,False,0,2026-10
+D100269,Enterprise,Automation,North America,E. Haddad,47000,Proposal,0.45,2026-04-05,2027-01-11,False,False,21150,2027-01
+D100799,SMB,Automation,EMEA,E. Haddad,10000,Closed Lost,0.0,2026-04-05,2026-06-24,True,False,0,2026-06
+D100316,Mid-Market,Core Platform,North America,H. Patel,37700,Closed Won,1.0,2026-04-06,2026-11-04,True,True,37700,2026-11
+D100111,Mid-Market,Analytics,APAC,D. Novak,83500,Closed Lost,0.0,2026-04-06,2026-09-22,True,False,0,2026-09
+D100395,Mid-Market,Core Platform,EMEA,E. Haddad,13900,Closed Lost,0.0,2026-04-08,2026-08-04,True,False,0,2026-08
+D100304,SMB,Core Platform,APAC,F. Lindqvist,5100,Negotiation,0.7,2026-04-08,2026-12-16,False,False,3570,2026-12
+D100371,Mid-Market,Automation,EMEA,B. Chen,74200,Closed Won,1.0,2026-04-08,2026-10-31,True,True,74200,2026-10
+D100030,SMB,Analytics,North America,E. Haddad,13300,Closed Lost,0.0,2026-04-09,2026-11-14,True,False,0,2026-11
+D100771,SMB,Automation,APAC,G. Mori,5400,Closed Lost,0.0,2026-04-09,2026-09-01,True,False,0,2026-09
+D100640,SMB,Core Platform,North America,G. Mori,5300,Closed Lost,0.0,2026-04-10,2026-08-21,True,False,0,2026-08
+D100349,Enterprise,Core Platform,North America,C. Okafor,118900,Closed Won,1.0,2026-04-12,2026-06-22,True,True,118900,2026-06
+D100285,Mid-Market,Core Platform,North America,G. Mori,35900,Closed Lost,0.0,2026-04-12,2026-09-12,True,False,0,2026-09
+D100007,SMB,Analytics,North America,F. Lindqvist,17500,Closed Lost,0.0,2026-04-12,2026-10-21,True,False,0,2026-10
+D100336,Enterprise,Analytics,EMEA,G. Mori,223900,Closed Lost,0.0,2026-04-12,2026-08-07,True,False,0,2026-08
+D100557,Mid-Market,Analytics,APAC,G. Mori,20600,Prospecting,0.1,2026-04-13,2027-02-27,False,False,2060,2027-02
+D100652,SMB,Core Platform,EMEA,C. Okafor,13700,Qualification,0.25,2026-04-13,2027-01-23,False,False,3425,2027-01
+D100095,SMB,Automation,North America,E. Haddad,27600,Closed Won,1.0,2026-04-15,2026-11-13,True,True,27600,2026-11
+D100454,Enterprise,Automation,APAC,E. Haddad,126100,Closed Lost,0.0,2026-04-15,2026-07-17,True,False,0,2026-07
+D100121,SMB,Automation,North America,H. Patel,12500,Closed Lost,0.0,2026-04-16,2026-11-07,True,False,0,2026-11
+D100460,SMB,Automation,North America,A. Rivera,21800,Negotiation,0.7,2026-04-17,2026-12-23,False,False,15260,2026-12
+D100110,Mid-Market,Analytics,North America,A. Rivera,69900,Proposal,0.45,2026-04-17,2027-02-13,False,False,31455,2027-02
+D100123,Mid-Market,Automation,EMEA,C. Okafor,39800,Closed Lost,0.0,2026-04-19,2026-08-10,True,False,0,2026-08
+D100714,SMB,Core Platform,North America,A. Rivera,9800,Qualification,0.25,2026-04-20,2027-03-09,False,False,2450,2027-03
+D100618,Enterprise,Core Platform,North America,F. Lindqvist,112700,Closed Lost,0.0,2026-04-20,2026-11-05,True,False,0,2026-11
+D100712,SMB,Analytics,APAC,H. Patel,5100,Closed Won,1.0,2026-04-20,2026-11-05,True,True,5100,2026-11
+D100667,SMB,Automation,North America,B. Chen,11700,Closed Lost,0.0,2026-04-21,2026-09-23,True,False,0,2026-09
+D100132,SMB,Automation,EMEA,F. Lindqvist,7000,Closed Lost,0.0,2026-04-22,2026-09-19,True,False,0,2026-09
+D100483,Mid-Market,Automation,North America,A. Rivera,45900,Negotiation,0.7,2026-04-22,2026-12-12,False,False,32130,2026-12
+D100791,Mid-Market,Core Platform,EMEA,H. Patel,46300,Closed Lost,0.0,2026-04-22,2026-07-18,True,False,0,2026-07
+D100383,Mid-Market,Automation,North America,E. Haddad,119100,Closed Lost,0.0,2026-04-22,2026-10-05,True,False,0,2026-10
+D100528,SMB,Core Platform,North America,D. Novak,8600,Closed Lost,0.0,2026-04-23,2026-09-22,True,False,0,2026-09
+D100380,SMB,Analytics,APAC,H. Patel,9800,Closed Lost,0.0,2026-04-23,2026-09-07,True,False,0,2026-09
+D100775,SMB,Automation,North America,A. Rivera,11500,Prospecting,0.1,2026-04-24,2027-05-12,False,False,1150,2027-05
+D100177,SMB,Core Platform,APAC,F. Lindqvist,5100,Closed Lost,0.0,2026-04-24,2026-11-25,True,False,0,2026-11
+D100766,Enterprise,Analytics,EMEA,E. Haddad,162900,Proposal,0.45,2026-04-25,2027-01-03,False,False,73305,2027-01
+D100046,Mid-Market,Analytics,EMEA,D. Novak,44100,Closed Lost,0.0,2026-04-25,2026-10-01,True,False,0,2026-10
+D100302,Mid-Market,Automation,North America,B. Chen,82500,Prospecting,0.1,2026-04-25,2027-02-04,False,False,8250,2027-02
+D100566,SMB,Core Platform,APAC,F. Lindqvist,11200,Prospecting,0.1,2026-04-25,2027-01-31,False,False,1120,2027-01
+D100537,Enterprise,Core Platform,North America,F. Lindqvist,93100,Proposal,0.45,2026-04-26,2027-01-31,False,False,41895,2027-01
+D100583,Mid-Market,Analytics,North America,F. Lindqvist,34700,Closed Lost,0.0,2026-04-26,2026-07-15,True,False,0,2026-07
+D100556,Mid-Market,Analytics,North America,B. Chen,55300,Closed Won,1.0,2026-04-26,2026-09-20,True,True,55300,2026-09
+D100592,Mid-Market,Core Platform,North America,A. Rivera,37200,Closed Lost,0.0,2026-04-26,2026-11-14,True,False,0,2026-11
+D100622,SMB,Core Platform,EMEA,G. Mori,6100,Closed Lost,0.0,2026-04-27,2026-07-08,True,False,0,2026-07
+D100672,SMB,Core Platform,APAC,B. Chen,7100,Closed Lost,0.0,2026-04-28,2026-07-27,True,False,0,2026-07
+D100199,Mid-Market,Analytics,North America,B. Chen,105900,Qualification,0.25,2026-04-28,2027-02-08,False,False,26475,2027-02
+D100572,Mid-Market,Automation,EMEA,D. Novak,8600,Qualification,0.25,2026-04-29,2027-03-30,False,False,2150,2027-03
+D100779,SMB,Analytics,North America,A. Rivera,35200,Closed Won,1.0,2026-04-29,2026-11-18,True,True,35200,2026-11
+D100167,SMB,Analytics,North America,B. Chen,6300,Closed Lost,0.0,2026-04-30,2026-08-29,True,False,0,2026-08
+D100700,Mid-Market,Core Platform,EMEA,H. Patel,52400,Closed Won,1.0,2026-04-30,2026-09-30,True,True,52400,2026-09
+D100093,Mid-Market,Analytics,North America,D. Novak,12600,Qualification,0.25,2026-05-01,2027-01-22,False,False,3150,2027-01
+D100429,SMB,Analytics,North America,H. Patel,5000,Proposal,0.45,2026-05-01,2026-12-18,False,False,2250,2026-12
+D100428,Enterprise,Analytics,North America,G. Mori,93300,Closed Won,1.0,2026-05-01,2026-09-10,True,True,93300,2026-09
+D100277,Mid-Market,Automation,APAC,G. Mori,29600,Prospecting,0.1,2026-05-01,2027-05-02,False,False,2960,2027-05
+D100596,SMB,Core Platform,EMEA,H. Patel,7300,Closed Lost,0.0,2026-05-01,2026-08-24,True,False,0,2026-08
+D100625,Mid-Market,Analytics,North America,D. Novak,39400,Closed Won,1.0,2026-05-02,2026-07-27,True,True,39400,2026-07
+D100245,SMB,Analytics,EMEA,C. Okafor,12900,Closed Won,1.0,2026-05-03,2026-08-04,True,True,12900,2026-08
+D100716,SMB,Core Platform,EMEA,H. Patel,12300,Closed Lost,0.0,2026-05-03,2026-08-24,True,False,0,2026-08
+D100282,Mid-Market,Core Platform,EMEA,B. Chen,14200,Proposal,0.45,2026-05-04,2026-12-27,False,False,6390,2026-12
+D100531,SMB,Automation,North America,B. Chen,5200,Prospecting,0.1,2026-05-04,2027-05-22,False,False,520,2027-05
+D100275,Mid-Market,Core Platform,EMEA,G. Mori,54300,Closed Lost,0.0,2026-05-05,2026-08-08,True,False,0,2026-08
+D100208,Enterprise,Core Platform,APAC,B. Chen,94100,Closed Lost,0.0,2026-05-07,2026-11-30,True,False,0,2026-11
+D100135,Enterprise,Automation,APAC,H. Patel,114400,Proposal,0.45,2026-05-07,2027-01-24,False,False,51480,2027-01
+D100780,Mid-Market,Core Platform,APAC,G. Mori,28500,Closed Won,1.0,2026-05-09,2026-10-27,True,True,28500,2026-10
+D100540,SMB,Automation,North America,E. Haddad,11200,Closed Won,1.0,2026-05-10,2026-08-16,True,True,11200,2026-08
+D100553,SMB,Analytics,APAC,E. Haddad,15900,Qualification,0.25,2026-05-10,2027-02-23,False,False,3975,2027-02
+D100098,Enterprise,Analytics,EMEA,G. Mori,105300,Closed Lost,0.0,2026-05-11,2026-10-07,True,False,0,2026-10
+D100742,SMB,Analytics,North America,D. Novak,10800,Closed Lost,0.0,2026-05-11,2026-10-17,True,False,0,2026-10
+D100561,Mid-Market,Core Platform,North America,D. Novak,65100,Closed Lost,0.0,2026-05-11,2026-08-17,True,False,0,2026-08
+D100266,Mid-Market,Core Platform,North America,C. Okafor,15600,Prospecting,0.1,2026-05-12,2027-03-18,False,False,1560,2027-03
+D100509,Enterprise,Core Platform,North America,H. Patel,110200,Closed Lost,0.0,2026-05-12,2026-07-16,True,False,0,2026-07
+D100067,Mid-Market,Automation,APAC,D. Novak,28200,Closed Lost,0.0,2026-05-12,2026-09-29,True,False,0,2026-09
+D100262,Mid-Market,Automation,North America,C. Okafor,18500,Qualification,0.25,2026-05-12,2027-03-07,False,False,4625,2027-03
+D100686,Mid-Market,Automation,North America,H. Patel,23800,Proposal,0.45,2026-05-12,2027-01-23,False,False,10710,2027-01
+D100411,SMB,Analytics,EMEA,E. Haddad,6300,Closed Won,1.0,2026-05-13,2026-08-29,True,True,6300,2026-08
+D100421,Enterprise,Analytics,EMEA,H. Patel,188300,Closed Won,1.0,2026-05-13,2026-11-17,True,True,188300,2026-11
+D100517,SMB,Analytics,EMEA,A. Rivera,8300,Closed Lost,0.0,2026-05-13,2026-10-23,True,False,0,2026-10
+D100033,Mid-Market,Automation,EMEA,C. Okafor,60700,Qualification,0.25,2026-05-13,2027-03-03,False,False,15175,2027-03
+D100320,SMB,Analytics,North America,F. Lindqvist,12900,Proposal,0.45,2026-05-13,2027-01-25,False,False,5805,2027-01
+D100224,Mid-Market,Automation,North America,G. Mori,13800,Closed Lost,0.0,2026-05-13,2026-09-24,True,False,0,2026-09
+D100263,Enterprise,Analytics,North America,G. Mori,32600,Prospecting,0.1,2026-05-14,2027-04-27,False,False,3260,2027-04
+D100453,Enterprise,Automation,North America,F. Lindqvist,95700,Closed Lost,0.0,2026-05-14,2026-11-12,True,False,0,2026-11
+D100413,SMB,Automation,North America,F. Lindqvist,8500,Closed Won,1.0,2026-05-15,2026-09-03,True,True,8500,2026-09
+D100317,SMB,Analytics,APAC,D. Novak,6600,Closed Lost,0.0,2026-05-15,2026-07-25,True,False,0,2026-07
+D100041,SMB,Core Platform,North America,F. Lindqvist,9500,Closed Won,1.0,2026-05-15,2026-10-13,True,True,9500,2026-10
+D100653,Mid-Market,Analytics,EMEA,B. Chen,90400,Closed Lost,0.0,2026-05-16,2026-07-30,True,False,0,2026-07
+D100100,SMB,Core Platform,North America,A. Rivera,14000,Negotiation,0.7,2026-05-16,2026-12-07,False,False,9800,2026-12
+D100053,SMB,Analytics,EMEA,G. Mori,7600,Closed Lost,0.0,2026-05-16,2026-10-07,True,False,0,2026-10
+D100499,Mid-Market,Core Platform,EMEA,C. Okafor,32200,Qualification,0.25,2026-05-17,2027-03-26,False,False,8050,2027-03
+D100495,Mid-Market,Automation,EMEA,F. Lindqvist,14800,Negotiation,0.7,2026-05-17,2026-12-24,False,False,10360,2026-12
+D100198,Enterprise,Analytics,EMEA,H. Patel,48200,Closed Lost,0.0,2026-05-17,2026-11-03,True,False,0,2026-11
+D100323,Mid-Market,Analytics,EMEA,C. Okafor,63700,Prospecting,0.1,2026-05-18,2027-01-17,False,False,6370,2027-01
+D100518,Enterprise,Analytics,EMEA,F. Lindqvist,94200,Closed Lost,0.0,2026-05-18,2026-07-25,True,False,0,2026-07
+D100136,SMB,Analytics,North America,H. Patel,12800,Closed Won,1.0,2026-05-19,2026-07-24,True,True,12800,2026-07
+D100175,Enterprise,Core Platform,North America,C. Okafor,173300,Closed Lost,0.0,2026-05-19,2026-11-24,True,False,0,2026-11
+D100587,Mid-Market,Core Platform,EMEA,C. Okafor,20400,Closed Won,1.0,2026-05-20,2026-11-21,True,True,20400,2026-11
+D100633,Mid-Market,Core Platform,North America,B. Chen,26900,Prospecting,0.1,2026-05-20,2027-03-11,False,False,2690,2027-03
+D100374,Enterprise,Analytics,North America,C. Okafor,127000,Closed Lost,0.0,2026-05-21,2026-07-25,True,False,0,2026-07
+D100634,Enterprise,Analytics,North America,A. Rivera,119900,Closed Won,1.0,2026-05-21,2026-09-09,True,True,119900,2026-09
+D100376,SMB,Automation,EMEA,C. Okafor,11400,Closed Won,1.0,2026-05-22,2026-09-06,True,True,11400,2026-09
+D100105,SMB,Automation,APAC,D. Novak,8600,Proposal,0.45,2026-05-23,2027-01-01,False,False,3870,2027-01
+D100664,Mid-Market,Core Platform,EMEA,C. Okafor,28600,Prospecting,0.1,2026-05-23,2027-02-15,False,False,2860,2027-02
+D100174,Enterprise,Automation,APAC,D. Novak,49500,Closed Lost,0.0,2026-05-24,2026-08-13,True,False,0,2026-08
+D100292,SMB,Automation,EMEA,D. Novak,10600,Closed Lost,0.0,2026-05-25,2026-10-18,True,False,0,2026-10
+D100536,Mid-Market,Analytics,APAC,A. Rivera,72500,Closed Won,1.0,2026-05-25,2026-09-07,True,True,72500,2026-09
+D100590,SMB,Analytics,EMEA,F. Lindqvist,5400,Closed Lost,0.0,2026-05-25,2026-09-04,True,False,0,2026-09
+D100401,SMB,Core Platform,North America,A. Rivera,8900,Prospecting,0.1,2026-05-25,2027-03-26,False,False,890,2027-03
+D100252,Mid-Market,Analytics,APAC,H. Patel,21900,Proposal,0.45,2026-05-26,2027-02-04,False,False,9855,2027-02
+D100352,SMB,Core Platform,North America,E. Haddad,10000,Closed Won,1.0,2026-05-26,2026-10-03,True,True,10000,2026-10
+D100306,Mid-Market,Core Platform,EMEA,F. Lindqvist,77600,Negotiation,0.7,2026-05-26,2026-12-22,False,False,54320,2026-12
+D100326,SMB,Analytics,North America,G. Mori,7800,Prospecting,0.1,2026-05-27,2027-03-31,False,False,780,2027-03
+D100355,Mid-Market,Analytics,EMEA,G. Mori,48300,Closed Lost,0.0,2026-05-27,2026-11-06,True,False,0,2026-11
+D100223,SMB,Automation,North America,E. Haddad,9600,Closed Lost,0.0,2026-05-27,2026-10-12,True,False,0,2026-10
+D100670,Enterprise,Core Platform,North America,A. Rivera,112200,Closed Lost,0.0,2026-05-28,2026-07-27,True,False,0,2026-07
+D100591,Mid-Market,Analytics,North America,A. Rivera,33500,Qualification,0.25,2026-05-28,2027-02-20,False,False,8375,2027-02
+D100229,Enterprise,Automation,North America,A. Rivera,205700,Prospecting,0.1,2026-05-28,2027-02-27,False,False,20570,2027-02
+D100570,Mid-Market,Core Platform,EMEA,F. Lindqvist,44000,Closed Won,1.0,2026-05-29,2026-08-05,True,True,44000,2026-08
+D100015,Mid-Market,Core Platform,EMEA,B. Chen,47200,Closed Won,1.0,2026-05-29,2026-08-31,True,True,47200,2026-08
+D100657,Mid-Market,Analytics,North America,E. Haddad,20100,Qualification,0.25,2026-05-29,2027-02-12,False,False,5025,2027-02
+D100774,Enterprise,Automation,North America,C. Okafor,319800,Negotiation,0.7,2026-05-29,2026-12-16,False,False,223860,2026-12
+D100318,Mid-Market,Analytics,North America,G. Mori,22000,Proposal,0.45,2026-05-29,2027-01-20,False,False,9900,2027-01
+D100363,Enterprise,Automation,APAC,H. Patel,68500,Proposal,0.45,2026-05-30,2027-01-19,False,False,30825,2027-01
+D100018,SMB,Core Platform,EMEA,B. Chen,12200,Closed Lost,0.0,2026-05-30,2026-09-17,True,False,0,2026-09
+D100669,Mid-Market,Automation,APAC,D. Novak,29400,Prospecting,0.1,2026-05-30,2027-02-01,False,False,2940,2027-02
+D100375,Enterprise,Core Platform,North America,E. Haddad,105000,Prospecting,0.1,2026-05-31,2027-01-29,False,False,10500,2027-01
+D100666,SMB,Automation,APAC,C. Okafor,22300,Closed Lost,0.0,2026-05-31,2026-11-10,True,False,0,2026-11
+D100052,SMB,Core Platform,North America,G. Mori,6800,Prospecting,0.1,2026-05-31,2027-03-04,False,False,680,2027-03
+D100790,Mid-Market,Analytics,North America,B. Chen,25900,Prospecting,0.1,2026-06-02,2027-02-17,False,False,2590,2027-02
+D100599,SMB,Core Platform,EMEA,F. Lindqvist,15300,Closed Lost,0.0,2026-06-02,2026-09-18,True,False,0,2026-09
+D100367,SMB,Analytics,North America,B. Chen,2900,Closed Lost,0.0,2026-06-02,2026-11-10,True,False,0,2026-11
+D100207,SMB,Analytics,North America,H. Patel,10800,Closed Lost,0.0,2026-06-02,2026-08-06,True,False,0,2026-08
+D100299,SMB,Analytics,EMEA,A. Rivera,6500,Closed Won,1.0,2026-06-02,2026-09-01,True,True,6500,2026-09
+D100673,SMB,Analytics,APAC,G. Mori,12800,Closed Lost,0.0,2026-06-03,2026-08-07,True,False,0,2026-08
+D100492,SMB,Automation,North America,F. Lindqvist,7000,Proposal,0.45,2026-06-03,2027-02-01,False,False,3150,2027-02
+D100239,Enterprise,Analytics,APAC,B. Chen,74500,Prospecting,0.1,2026-06-03,2027-02-02,False,False,7450,2027-02
+D100755,Mid-Market,Analytics,APAC,E. Haddad,33200,Closed Lost,0.0,2026-06-04,2026-10-08,True,False,0,2026-10
+D100762,Enterprise,Automation,EMEA,A. Rivera,86900,Closed Lost,0.0,2026-06-04,2026-10-30,True,False,0,2026-10
+D100392,SMB,Core Platform,APAC,A. Rivera,17000,Closed Lost,0.0,2026-06-05,2026-10-23,True,False,0,2026-10
+D100529,Mid-Market,Core Platform,North America,E. Haddad,21500,Qualification,0.25,2026-06-05,2027-01-05,False,False,5375,2027-01
+D100082,SMB,Core Platform,North America,G. Mori,20600,Qualification,0.25,2026-06-05,2027-03-17,False,False,5150,2027-03
+D100356,SMB,Analytics,APAC,H. Patel,10900,Closed Lost,0.0,2026-06-05,2026-11-15,True,False,0,2026-11
+D100663,Enterprise,Analytics,EMEA,D. Novak,404800,Negotiation,0.7,2026-06-05,2026-12-13,False,False,283360,2026-12
+D100145,Mid-Market,Automation,EMEA,C. Okafor,34700,Prospecting,0.1,2026-06-06,2027-03-14,False,False,3470,2027-03
+D100259,SMB,Automation,North America,A. Rivera,9200,Prospecting,0.1,2026-06-06,2027-01-23,False,False,920,2027-01
+D100563,SMB,Automation,North America,B. Chen,7200,Closed Lost,0.0,2026-06-06,2026-08-29,True,False,0,2026-08
+D100057,SMB,Automation,APAC,E. Haddad,9000,Closed Lost,0.0,2026-06-08,2026-09-06,True,False,0,2026-09
+D100137,Mid-Market,Core Platform,EMEA,C. Okafor,112200,Closed Lost,0.0,2026-06-08,2026-10-14,True,False,0,2026-10
+D100139,Enterprise,Core Platform,North America,E. Haddad,103200,Closed Won,1.0,2026-06-09,2026-10-06,True,True,103200,2026-10
+D100180,SMB,Core Platform,North America,F. Lindqvist,9300,Closed Lost,0.0,2026-06-10,2026-11-01,True,False,0,2026-11
+D100725,Enterprise,Automation,North America,D. Novak,199000,Closed Lost,0.0,2026-06-10,2026-10-18,True,False,0,2026-10
+D100009,Mid-Market,Core Platform,North America,A. Rivera,61800,Prospecting,0.1,2026-06-10,2027-05-26,False,False,6180,2027-05
+D100610,SMB,Automation,North America,A. Rivera,22900,Closed Won,1.0,2026-06-10,2026-11-08,True,True,22900,2026-11
+D100609,Mid-Market,Core Platform,North America,D. Novak,60500,Closed Lost,0.0,2026-06-10,2026-10-04,True,False,0,2026-10
+D100103,SMB,Core Platform,North America,A. Rivera,5700,Negotiation,0.7,2026-06-10,2027-01-11,False,False,3990,2027-01
+D100486,Mid-Market,Automation,EMEA,E. Haddad,43200,Prospecting,0.1,2026-06-11,2027-03-09,False,False,4320,2027-03
+D100212,Enterprise,Automation,APAC,D. Novak,108500,Closed Lost,0.0,2026-06-11,2026-08-31,True,False,0,2026-08
+D100265,Enterprise,Analytics,EMEA,H. Patel,89400,Closed Lost,0.0,2026-06-11,2026-10-02,True,False,0,2026-10
+D100685,Mid-Market,Automation,North America,F. Lindqvist,49800,Closed Won,1.0,2026-06-11,2026-08-15,True,True,49800,2026-08
+D100314,Mid-Market,Core Platform,APAC,G. Mori,23900,Closed Lost,0.0,2026-06-11,2026-09-02,True,False,0,2026-09
+D100147,Mid-Market,Analytics,North America,G. Mori,23900,Prospecting,0.1,2026-06-12,2027-04-26,False,False,2390,2027-04
+D100643,Mid-Market,Core Platform,APAC,A. Rivera,29900,Negotiation,0.7,2026-06-12,2027-01-10,False,False,20930,2027-01
+D100348,SMB,Core Platform,North America,G. Mori,7900,Closed Lost,0.0,2026-06-12,2026-09-27,True,False,0,2026-09
+D100077,SMB,Analytics,North America,E. Haddad,12200,Negotiation,0.7,2026-06-13,2026-12-15,False,False,8540,2026-12
+D100740,Enterprise,Analytics,North America,C. Okafor,86200,Closed Lost,0.0,2026-06-13,2026-11-25,True,False,0,2026-11
+D100152,Enterprise,Analytics,North America,H. Patel,51600,Closed Won,1.0,2026-06-13,2026-11-07,True,True,51600,2026-11
+D100615,SMB,Analytics,EMEA,D. Novak,4400,Prospecting,0.1,2026-06-14,2027-03-02,False,False,440,2027-03
+D100049,Enterprise,Automation,APAC,D. Novak,233400,Prospecting,0.1,2026-06-14,2027-04-11,False,False,23340,2027-04
+D100112,Mid-Market,Automation,EMEA,B. Chen,63500,Qualification,0.25,2026-06-14,2027-02-11,False,False,15875,2027-02
+D100378,Mid-Market,Core Platform,APAC,B. Chen,41600,Closed Lost,0.0,2026-06-14,2026-09-14,True,False,0,2026-09
+D100641,SMB,Analytics,EMEA,A. Rivera,6000,Closed Lost,0.0,2026-06-15,2026-10-14,True,False,0,2026-10
+D100166,SMB,Analytics,North America,D. Novak,12000,Closed Lost,0.0,2026-06-15,2026-11-20,True,False,0,2026-11
+D100472,Enterprise,Analytics,EMEA,D. Novak,41800,Qualification,0.25,2026-06-15,2027-03-07,False,False,10450,2027-03
+D100736,Mid-Market,Analytics,North America,A. Rivera,16000,Qualification,0.25,2026-06-15,2027-03-07,False,False,4000,2027-03
+D100496,Mid-Market,Automation,North America,C. Okafor,45200,Prospecting,0.1,2026-06-16,2027-04-27,False,False,4520,2027-04
+D100004,Enterprise,Core Platform,North America,G. Mori,171700,Closed Won,1.0,2026-06-17,2026-11-28,True,True,171700,2026-11
+D100568,Mid-Market,Automation,North America,C. Okafor,40000,Prospecting,0.1,2026-06-17,2027-05-13,False,False,4000,2027-05
+D100130,Enterprise,Automation,EMEA,A. Rivera,122800,Closed Lost,0.0,2026-06-18,2026-08-14,True,False,0,2026-08
+D100650,Mid-Market,Analytics,North America,D. Novak,33100,Closed Won,1.0,2026-06-19,2026-10-11,True,True,33100,2026-10
+D100307,SMB,Core Platform,North America,G. Mori,6700,Closed Lost,0.0,2026-06-21,2026-09-09,True,False,0,2026-09
+D100471,Mid-Market,Analytics,EMEA,H. Patel,29500,Qualification,0.25,2026-06-22,2027-03-18,False,False,7375,2027-03
+D100240,SMB,Analytics,North America,C. Okafor,14000,Closed Lost,0.0,2026-06-22,2026-10-25,True,False,0,2026-10
+D100795,Mid-Market,Analytics,EMEA,B. Chen,43600,Closed Won,1.0,2026-06-22,2026-09-01,True,True,43600,2026-09
+D100218,SMB,Core Platform,APAC,E. Haddad,10300,Prospecting,0.1,2026-06-22,2027-04-09,False,False,1030,2027-04
+D100416,Enterprise,Analytics,North America,D. Novak,70300,Qualification,0.25,2026-06-23,2027-03-05,False,False,17575,2027-03
+D100022,SMB,Automation,APAC,E. Haddad,11600,Closed Lost,0.0,2026-06-23,2026-10-13,True,False,0,2026-10
+D100154,Enterprise,Analytics,APAC,B. Chen,90300,Qualification,0.25,2026-06-24,2027-01-10,False,False,22575,2027-01
+D100697,SMB,Analytics,North America,A. Rivera,15600,Prospecting,0.1,2026-06-24,2027-03-11,False,False,1560,2027-03
+D100636,SMB,Core Platform,North America,G. Mori,10000,Prospecting,0.1,2026-06-24,2027-02-19,False,False,1000,2027-02
+D100578,SMB,Analytics,North America,C. Okafor,6000,Negotiation,0.7,2026-06-24,2026-12-29,False,False,4200,2026-12
+D100493,Mid-Market,Core Platform,EMEA,C. Okafor,46400,Closed Lost,0.0,2026-06-24,2026-11-16,True,False,0,2026-11
+D100730,Mid-Market,Core Platform,EMEA,H. Patel,55700,Qualification,0.25,2026-06-24,2027-03-30,False,False,13925,2027-03
+D100511,SMB,Automation,North America,E. Haddad,6400,Closed Lost,0.0,2026-06-25,2026-08-20,True,False,0,2026-08
+D100424,SMB,Core Platform,North America,C. Okafor,18000,Proposal,0.45,2026-06-25,2026-12-27,False,False,8100,2026-12
+D100491,SMB,Core Platform,APAC,B. Chen,14000,Proposal,0.45,2026-06-26,2027-01-30,False,False,6300,2027-01
+D100289,Enterprise,Analytics,North America,C. Okafor,33400,Closed Lost,0.0,2026-06-26,2026-08-15,True,False,0,2026-08
+D100327,Mid-Market,Core Platform,North America,D. Novak,65800,Negotiation,0.7,2026-06-26,2026-12-18,False,False,46060,2026-12
+D100782,Mid-Market,Automation,APAC,C. Okafor,45400,Closed Lost,0.0,2026-06-26,2026-09-11,True,False,0,2026-09
+D100354,Mid-Market,Automation,North America,D. Novak,26900,Proposal,0.45,2026-06-26,2026-12-31,False,False,12105,2026-12
+D100426,Mid-Market,Analytics,North America,C. Okafor,32900,Prospecting,0.1,2026-06-26,2027-04-22,False,False,3290,2027-04
+D100011,SMB,Core Platform,APAC,H. Patel,8600,Prospecting,0.1,2026-06-26,2027-02-27,False,False,860,2027-02
+D100758,Enterprise,Analytics,APAC,D. Novak,186800,Closed Lost,0.0,2026-06-26,2026-09-29,True,False,0,2026-09
+D100749,SMB,Analytics,APAC,C. Okafor,10600,Prospecting,0.1,2026-06-27,2027-05-18,False,False,1060,2027-05
+D100178,SMB,Core Platform,EMEA,D. Novak,11300,Closed Lost,0.0,2026-06-27,2026-08-17,True,False,0,2026-08
+D100129,SMB,Core Platform,North America,D. Novak,6700,Closed Lost,0.0,2026-06-28,2026-08-24,True,False,0,2026-08
+D100382,SMB,Core Platform,North America,C. Okafor,5100,Closed Lost,0.0,2026-06-28,2026-09-29,True,False,0,2026-09
+D100193,SMB,Core Platform,North America,A. Rivera,9500,Prospecting,0.1,2026-06-28,2027-05-19,False,False,950,2027-05
+D100601,SMB,Core Platform,EMEA,H. Patel,9800,Negotiation,0.7,2026-06-29,2026-12-07,False,False,6860,2026-12
+D100501,SMB,Automation,APAC,E. Haddad,3600,Qualification,0.25,2026-06-29,2027-03-11,False,False,900,2027-03
+D100408,Enterprise,Automation,North America,C. Okafor,111700,Proposal,0.45,2026-06-30,2027-01-31,False,False,50265,2027-01
+D100504,Mid-Market,Automation,North America,A. Rivera,25500,Qualification,0.25,2026-06-30,2027-03-18,False,False,6375,2027-03
+D100668,Mid-Market,Core Platform,EMEA,F. Lindqvist,35500,Prospecting,0.1,2026-06-30,2027-03-09,False,False,3550,2027-03
+D100564,SMB,Automation,North America,H. Patel,9900,Proposal,0.45,2026-06-30,2026-12-28,False,False,4455,2026-12
+D100301,Enterprise,Analytics,APAC,F. Lindqvist,281400,Prospecting,0.1,2026-07-02,2027-03-18,False,False,28140,2027-03
+D100704,Mid-Market,Automation,EMEA,F. Lindqvist,29600,Prospecting,0.1,2026-07-02,2027-04-04,False,False,2960,2027-04
+D100125,Mid-Market,Automation,APAC,E. Haddad,44800,Closed Won,1.0,2026-07-03,2026-11-20,True,True,44800,2026-11
+D100642,Enterprise,Analytics,North America,H. Patel,81600,Qualification,0.25,2026-07-03,2027-01-04,False,False,20400,2027-01
+D100551,Enterprise,Core Platform,North America,A. Rivera,72800,Proposal,0.45,2026-07-05,2027-01-30,False,False,32760,2027-01
+D100104,SMB,Automation,APAC,A. Rivera,11200,Negotiation,0.7,2026-07-05,2026-12-14,False,False,7840,2026-12
+D100548,SMB,Automation,North America,E. Haddad,8700,Closed Lost,0.0,2026-07-05,2026-08-24,True,False,0,2026-08
+D100054,SMB,Core Platform,North America,A. Rivera,7400,Closed Lost,0.0,2026-07-06,2026-11-03,True,False,0,2026-11
+D100362,Enterprise,Core Platform,APAC,D. Novak,211200,Closed Lost,0.0,2026-07-06,2026-09-16,True,False,0,2026-09
+D100497,SMB,Automation,EMEA,D. Novak,14500,Proposal,0.45,2026-07-07,2026-12-16,False,False,6525,2026-12
+D100203,Enterprise,Core Platform,North America,B. Chen,142200,Negotiation,0.7,2026-07-08,2026-12-16,False,False,99540,2026-12
+D100397,Mid-Market,Automation,North America,C. Okafor,68500,Closed Lost,0.0,2026-07-10,2026-11-10,True,False,0,2026-11
+D100715,Enterprise,Core Platform,North America,E. Haddad,137600,Closed Lost,0.0,2026-07-10,2026-11-27,True,False,0,2026-11
+D100798,SMB,Core Platform,APAC,D. Novak,20000,Closed Won,1.0,2026-07-10,2026-11-19,True,True,20000,2026-11
+D100718,SMB,Automation,EMEA,D. Novak,11500,Closed Lost,0.0,2026-07-11,2026-11-02,True,False,0,2026-11
+D100772,SMB,Core Platform,EMEA,B. Chen,15900,Prospecting,0.1,2026-07-11,2027-03-24,False,False,1590,2027-03
+D100286,Enterprise,Analytics,APAC,F. Lindqvist,168400,Negotiation,0.7,2026-07-11,2026-12-09,False,False,117880,2026-12
+D100332,SMB,Automation,EMEA,G. Mori,15300,Proposal,0.45,2026-07-12,2027-02-08,False,False,6885,2027-02
+D100547,Enterprise,Automation,EMEA,G. Mori,165500,Proposal,0.45,2026-07-13,2026-12-28,False,False,74475,2026-12
+D100249,Mid-Market,Core Platform,North America,D. Novak,23000,Proposal,0.45,2026-07-13,2027-01-04,False,False,10350,2027-01
+D100484,Enterprise,Core Platform,North America,D. Novak,58300,Prospecting,0.1,2026-07-14,2027-01-17,False,False,5830,2027-01
+D100723,SMB,Analytics,North America,A. Rivera,11600,Prospecting,0.1,2026-07-14,2027-02-26,False,False,1160,2027-02
+D100728,Mid-Market,Core Platform,North America,A. Rivera,42500,Closed Won,1.0,2026-07-15,2026-09-14,True,True,42500,2026-09
+D100701,Mid-Market,Core Platform,North America,A. Rivera,43800,Closed Lost,0.0,2026-07-15,2026-08-28,True,False,0,2026-08
+D100476,Mid-Market,Analytics,EMEA,H. Patel,25900,Proposal,0.45,2026-07-15,2027-01-20,False,False,11655,2027-01
+D100554,Enterprise,Automation,North America,F. Lindqvist,39300,Prospecting,0.1,2026-07-16,2027-03-16,False,False,3930,2027-03
+D100597,SMB,Automation,North America,A. Rivera,6700,Closed Lost,0.0,2026-07-17,2026-11-02,True,False,0,2026-11
+D100606,SMB,Core Platform,North America,B. Chen,10100,Closed Lost,0.0,2026-07-18,2026-10-02,True,False,0,2026-10
+D100498,Mid-Market,Automation,APAC,B. Chen,66700,Closed Lost,0.0,2026-07-19,2026-11-23,True,False,0,2026-11
+D100234,SMB,Analytics,North America,C. Okafor,6700,Closed Won,1.0,2026-07-20,2026-11-03,True,True,6700,2026-11
+D100288,Mid-Market,Core Platform,APAC,G. Mori,24500,Closed Lost,0.0,2026-07-21,2026-10-24,True,False,0,2026-10
+D100142,SMB,Analytics,North America,B. Chen,8400,Closed Won,1.0,2026-07-21,2026-09-08,True,True,8400,2026-09
+D100219,Mid-Market,Core Platform,APAC,B. Chen,23900,Prospecting,0.1,2026-07-22,2027-05-28,False,False,2390,2027-05
+D100364,SMB,Automation,EMEA,E. Haddad,12600,Proposal,0.45,2026-07-22,2027-01-16,False,False,5670,2027-01
+D100538,Enterprise,Analytics,EMEA,G. Mori,94600,Closed Won,1.0,2026-07-22,2026-09-07,True,True,94600,2026-09
+D100783,SMB,Analytics,North America,G. Mori,10100,Prospecting,0.1,2026-07-23,2027-05-12,False,False,1010,2027-05
+D100016,SMB,Automation,North America,C. Okafor,14800,Closed Lost,0.0,2026-07-23,2026-10-15,True,False,0,2026-10
+D100437,Mid-Market,Core Platform,APAC,H. Patel,21700,Closed Lost,0.0,2026-07-23,2026-11-17,True,False,0,2026-11
+D100298,SMB,Automation,North America,A. Rivera,13600,Qualification,0.25,2026-07-24,2027-03-13,False,False,3400,2027-03
+D100770,Mid-Market,Core Platform,North America,C. Okafor,47500,Prospecting,0.1,2026-07-26,2027-01-31,False,False,4750,2027-01
+D100261,SMB,Core Platform,EMEA,B. Chen,15100,Negotiation,0.7,2026-07-26,2026-12-26,False,False,10570,2026-12
+D100027,Enterprise,Analytics,North America,D. Novak,62500,Closed Lost,0.0,2026-07-27,2026-10-15,True,False,0,2026-10
+D100400,Mid-Market,Automation,APAC,D. Novak,26900,Prospecting,0.1,2026-07-27,2027-01-26,False,False,2690,2027-01
+D100221,Mid-Market,Automation,North America,E. Haddad,41600,Negotiation,0.7,2026-07-28,2026-12-06,False,False,29120,2026-12
+D100784,SMB,Core Platform,EMEA,G. Mori,7500,Closed Won,1.0,2026-07-28,2026-10-02,True,True,7500,2026-10
+D100131,SMB,Automation,North America,H. Patel,5600,Closed Lost,0.0,2026-07-28,2026-11-09,True,False,0,2026-11
+D100474,Mid-Market,Automation,EMEA,G. Mori,31400,Proposal,0.45,2026-07-29,2027-01-25,False,False,14130,2027-01
+D100008,Enterprise,Core Platform,North America,B. Chen,168900,Closed Lost,0.0,2026-07-30,2026-11-04,True,False,0,2026-11
+D100086,SMB,Analytics,North America,C. Okafor,21400,Prospecting,0.1,2026-07-30,2027-05-05,False,False,2140,2027-05
+D100273,SMB,Automation,North America,C. Okafor,5200,Closed Lost,0.0,2026-07-30,2026-11-21,True,False,0,2026-11
+D100398,Mid-Market,Core Platform,APAC,A. Rivera,23800,Qualification,0.25,2026-07-30,2027-03-07,False,False,5950,2027-03
+D100043,Mid-Market,Analytics,North America,A. Rivera,45800,Closed Lost,0.0,2026-07-30,2026-09-24,True,False,0,2026-09
+D100655,Mid-Market,Automation,APAC,B. Chen,19100,Closed Won,1.0,2026-07-31,2026-10-02,True,True,19100,2026-10
+D100393,SMB,Analytics,North America,A. Rivera,6600,Closed Lost,0.0,2026-07-31,2026-09-26,True,False,0,2026-09
+D100512,Enterprise,Automation,APAC,A. Rivera,81500,Proposal,0.45,2026-08-01,2026-12-24,False,False,36675,2026-12
+D100630,SMB,Analytics,North America,B. Chen,7300,Closed Lost,0.0,2026-08-01,2026-10-24,True,False,0,2026-10
+D100546,Mid-Market,Core Platform,EMEA,E. Haddad,46100,Prospecting,0.1,2026-08-01,2027-02-05,False,False,4610,2027-02
+D100231,Mid-Market,Automation,EMEA,H. Patel,60500,Proposal,0.45,2026-08-01,2027-01-19,False,False,27225,2027-01
+D100441,Enterprise,Automation,North America,C. Okafor,89400,Closed Lost,0.0,2026-08-02,2026-10-30,True,False,0,2026-10
+D100079,SMB,Analytics,EMEA,G. Mori,9000,Closed Won,1.0,2026-08-02,2026-10-14,True,True,9000,2026-10
+D100160,Enterprise,Analytics,EMEA,D. Novak,174800,Prospecting,0.1,2026-08-03,2027-04-07,False,False,17480,2027-04
+D100222,SMB,Core Platform,North America,G. Mori,11300,Qualification,0.25,2026-08-03,2027-03-29,False,False,2825,2027-03
+D100423,Enterprise,Analytics,North America,D. Novak,97600,Closed Won,1.0,2026-08-05,2026-10-10,True,True,97600,2026-10
+D100257,Enterprise,Analytics,North America,A. Rivera,48500,Prospecting,0.1,2026-08-05,2027-03-06,False,False,4850,2027-03
+D100281,Enterprise,Core Platform,North America,H. Patel,84800,Proposal,0.45,2026-08-05,2027-01-13,False,False,38160,2027-01
+D100733,Mid-Market,Automation,APAC,C. Okafor,25400,Prospecting,0.1,2026-08-05,2027-01-29,False,False,2540,2027-01
+D100639,SMB,Automation,EMEA,H. Patel,12600,Prospecting,0.1,2026-08-05,2027-01-25,False,False,1260,2027-01
+D100447,SMB,Analytics,EMEA,B. Chen,6400,Qualification,0.25,2026-08-05,2027-02-05,False,False,1600,2027-02
+D100248,Mid-Market,Analytics,EMEA,H. Patel,64900,Closed Lost,0.0,2026-08-05,2026-11-05,True,False,0,2026-11
+D100284,SMB,Analytics,EMEA,A. Rivera,9000,Proposal,0.45,2026-08-05,2027-01-07,False,False,4050,2027-01
+D100773,SMB,Analytics,North America,H. Patel,14500,Closed Lost,0.0,2026-08-06,2026-11-01,True,False,0,2026-11
+D100088,Enterprise,Automation,North America,H. Patel,73800,Qualification,0.25,2026-08-06,2027-01-13,False,False,18450,2027-01
+D100190,SMB,Analytics,APAC,D. Novak,3800,Closed Lost,0.0,2026-08-06,2026-11-10,True,False,0,2026-11
+D100107,Mid-Market,Automation,EMEA,G. Mori,36800,Qualification,0.25,2026-08-07,2027-02-14,False,False,9200,2027-02
+D100699,Mid-Market,Automation,North America,A. Rivera,33100,Closed Lost,0.0,2026-08-07,2026-09-28,True,False,0,2026-09
+D100425,SMB,Analytics,EMEA,G. Mori,8200,Qualification,0.25,2026-08-07,2027-01-23,False,False,2050,2027-01
+D100680,Enterprise,Automation,EMEA,C. Okafor,88800,Closed Lost,0.0,2026-08-08,2026-10-16,True,False,0,2026-10
+D100168,Mid-Market,Core Platform,North America,E. Haddad,58400,Closed Won,1.0,2026-08-08,2026-11-08,True,True,58400,2026-11
+D100029,SMB,Core Platform,North America,D. Novak,13900,Closed Lost,0.0,2026-08-08,2026-09-16,True,False,0,2026-09
+D100787,Mid-Market,Automation,EMEA,A. Rivera,76400,Prospecting,0.1,2026-08-08,2027-05-10,False,False,7640,2027-05
+D100153,SMB,Analytics,North America,H. Patel,6200,Proposal,0.45,2026-08-09,2027-01-04,False,False,2790,2027-01
+D100271,Enterprise,Core Platform,North America,E. Haddad,221000,Closed Lost,0.0,2026-08-09,2026-10-27,True,False,0,2026-10
+D100279,SMB,Core Platform,North America,G. Mori,21000,Closed Won,1.0,2026-08-10,2026-11-20,True,True,21000,2026-11
+D100430,SMB,Analytics,North America,H. Patel,7400,Prospecting,0.1,2026-08-10,2027-05-24,False,False,740,2027-05
+D100092,Mid-Market,Analytics,EMEA,C. Okafor,29800,Negotiation,0.7,2026-08-11,2026-12-23,False,False,20860,2026-12
+D100189,Mid-Market,Automation,North America,H. Patel,49200,Prospecting,0.1,2026-08-11,2027-02-01,False,False,4920,2027-02
+D100065,SMB,Analytics,APAC,C. Okafor,13200,Closed Lost,0.0,2026-08-12,2026-11-08,True,False,0,2026-11
+D100487,Mid-Market,Analytics,EMEA,C. Okafor,78800,Proposal,0.45,2026-08-12,2027-01-19,False,False,35460,2027-01
+D100746,Mid-Market,Core Platform,North America,G. Mori,86500,Closed Lost,0.0,2026-08-12,2026-10-22,True,False,0,2026-10
+D100524,Enterprise,Automation,North America,G. Mori,172700,Qualification,0.25,2026-08-13,2027-02-05,False,False,43175,2027-02
+D100695,Mid-Market,Automation,North America,G. Mori,28500,Proposal,0.45,2026-08-13,2027-01-28,False,False,12825,2027-01
+D100689,Mid-Market,Analytics,North America,F. Lindqvist,14800,Closed Won,1.0,2026-08-13,2026-09-25,True,True,14800,2026-09
+D100629,SMB,Automation,North America,C. Okafor,14400,Prospecting,0.1,2026-08-14,2027-04-15,False,False,1440,2027-04
+D100048,SMB,Automation,APAC,C. Okafor,4800,Closed Won,1.0,2026-08-15,2026-10-19,True,True,4800,2026-10
+D100485,Mid-Market,Analytics,North America,C. Okafor,31900,Closed Won,1.0,2026-08-15,2026-10-29,True,True,31900,2026-10
+D100037,Mid-Market,Analytics,North America,E. Haddad,16000,Prospecting,0.1,2026-08-16,2027-02-22,False,False,1600,2027-02
+D100074,Enterprise,Automation,North America,C. Okafor,483000,Prospecting,0.1,2026-08-16,2027-02-23,False,False,48300,2027-02
+D100379,SMB,Automation,APAC,H. Patel,9500,Qualification,0.25,2026-08-16,2027-03-05,False,False,2375,2027-03
+D100260,Enterprise,Automation,EMEA,B. Chen,98700,Closed Lost,0.0,2026-08-16,2026-10-12,True,False,0,2026-10
+D100620,SMB,Automation,APAC,E. Haddad,15900,Closed Lost,0.0,2026-08-16,2026-10-01,True,False,0,2026-10
+D100308,Mid-Market,Core Platform,North America,G. Mori,40000,Closed Won,1.0,2026-08-17,2026-10-10,True,True,40000,2026-10
+D100042,SMB,Analytics,North America,G. Mori,19600,Closed Lost,0.0,2026-08-17,2026-11-03,True,False,0,2026-11
+D100006,SMB,Core Platform,EMEA,C. Okafor,7400,Prospecting,0.1,2026-08-17,2027-02-26,False,False,740,2027-02
+D100462,SMB,Core Platform,EMEA,E. Haddad,4500,Proposal,0.45,2026-08-17,2026-12-18,False,False,2025,2026-12
+D100678,Enterprise,Analytics,EMEA,F. Lindqvist,35900,Closed Lost,0.0,2026-08-18,2026-11-18,True,False,0,2026-11
+D100227,SMB,Automation,North America,E. Haddad,7700,Closed Won,1.0,2026-08-18,2026-10-17,True,True,7700,2026-10
+D100530,SMB,Automation,APAC,A. Rivera,11600,Closed Won,1.0,2026-08-18,2026-11-19,True,True,11600,2026-11
+D100659,Mid-Market,Automation,North America,D. Novak,18800,Prospecting,0.1,2026-08-18,2027-02-22,False,False,1880,2027-02
+D100508,Mid-Market,Core Platform,APAC,C. Okafor,38600,Qualification,0.25,2026-08-18,2027-03-12,False,False,9650,2027-03
+D100729,Mid-Market,Core Platform,North America,F. Lindqvist,52400,Qualification,0.25,2026-08-18,2027-02-10,False,False,13100,2027-02
+D100179,SMB,Automation,North America,D. Novak,17900,Closed Lost,0.0,2026-08-18,2026-10-16,True,False,0,2026-10
+D100311,Mid-Market,Automation,North America,G. Mori,33300,Closed Lost,0.0,2026-08-20,2026-11-28,True,False,0,2026-11
+D100477,SMB,Analytics,North America,C. Okafor,8000,Prospecting,0.1,2026-08-20,2027-02-12,False,False,800,2027-02
+D100751,Mid-Market,Automation,North America,B. Chen,58400,Qualification,0.25,2026-08-20,2027-03-28,False,False,14600,2027-03
+D100025,Enterprise,Automation,APAC,B. Chen,133800,Closed Lost,0.0,2026-08-21,2026-10-20,True,False,0,2026-10
+D100788,SMB,Automation,APAC,C. Okafor,13100,Closed Lost,0.0,2026-08-21,2026-10-15,True,False,0,2026-10
+D100510,Enterprise,Core Platform,EMEA,C. Okafor,62400,Closed Won,1.0,2026-08-21,2026-10-31,True,True,62400,2026-10
+D100654,SMB,Core Platform,APAC,A. Rivera,6300,Prospecting,0.1,2026-08-22,2027-01-18,False,False,630,2027-01
+D100044,SMB,Core Platform,North America,D. Novak,3800,Qualification,0.25,2026-08-22,2027-02-25,False,False,950,2027-02
+D100390,SMB,Analytics,North America,B. Chen,4400,Negotiation,0.7,2026-08-22,2027-01-05,False,False,3080,2027-01
+D100698,SMB,Core Platform,North America,C. Okafor,18600,Closed Lost,0.0,2026-08-22,2026-10-23,True,False,0,2026-10
+D100658,SMB,Core Platform,North America,D. Novak,5400,Closed Won,1.0,2026-08-23,2026-11-24,True,True,5400,2026-11
+D100569,Mid-Market,Automation,APAC,B. Chen,33000,Closed Lost,0.0,2026-08-23,2026-10-02,True,False,0,2026-10
+D100115,SMB,Automation,EMEA,D. Novak,15400,Closed Won,1.0,2026-08-24,2026-10-06,True,True,15400,2026-10
+D100274,SMB,Analytics,EMEA,A. Rivera,11500,Closed Lost,0.0,2026-08-24,2026-11-26,True,False,0,2026-11
+D100060,SMB,Analytics,North America,B. Chen,7100,Closed Lost,0.0,2026-08-24,2026-10-21,True,False,0,2026-10
+D100793,Enterprise,Core Platform,North America,C. Okafor,44600,Closed Lost,0.0,2026-08-24,2026-10-17,True,False,0,2026-10
+D100066,SMB,Automation,North America,G. Mori,4500,Prospecting,0.1,2026-08-25,2027-04-15,False,False,450,2027-04
+D100213,SMB,Analytics,APAC,F. Lindqvist,12600,Prospecting,0.1,2026-08-25,2027-02-02,False,False,1260,2027-02
+D100394,Enterprise,Automation,APAC,E. Haddad,139700,Qualification,0.25,2026-08-25,2027-01-14,False,False,34925,2027-01
+D100055,SMB,Core Platform,APAC,D. Novak,7100,Prospecting,0.1,2026-08-26,2027-02-23,False,False,710,2027-02
+D100329,Mid-Market,Automation,North America,H. Patel,30500,Closed Lost,0.0,2026-08-27,2026-09-26,True,False,0,2026-09
+D100752,Mid-Market,Automation,EMEA,G. Mori,48000,Closed Won,1.0,2026-08-28,2026-11-04,True,True,48000,2026-11
+D100431,SMB,Core Platform,APAC,A. Rivera,9900,Closed Lost,0.0,2026-08-28,2026-10-05,True,False,0,2026-10
+D100738,Mid-Market,Core Platform,North America,C. Okafor,56200,Qualification,0.25,2026-08-29,2026-12-31,False,False,14050,2026-12
+D100446,SMB,Analytics,North America,C. Okafor,7200,Qualification,0.25,2026-08-29,2027-02-19,False,False,1800,2027-02
+D100470,Mid-Market,Core Platform,North America,D. Novak,38200,Closed Lost,0.0,2026-08-31,2026-11-16,True,False,0,2026-11
+D100705,SMB,Core Platform,North America,B. Chen,10200,Closed Lost,0.0,2026-08-31,2026-11-08,True,False,0,2026-11
+D100155,SMB,Core Platform,North America,B. Chen,18300,Closed Lost,0.0,2026-08-31,2026-10-18,True,False,0,2026-10
+D100365,Mid-Market,Automation,North America,G. Mori,22200,Prospecting,0.1,2026-09-02,2027-02-26,False,False,2220,2027-02
+D100768,Enterprise,Core Platform,North America,A. Rivera,106600,Negotiation,0.7,2026-09-02,2027-01-01,False,False,74620,2027-01
+D100417,SMB,Automation,EMEA,B. Chen,6800,Closed Lost,0.0,2026-09-03,2026-10-29,True,False,0,2026-10
+D100765,Enterprise,Core Platform,North America,B. Chen,264400,Closed Lost,0.0,2026-09-04,2026-10-21,True,False,0,2026-10
+D100792,Mid-Market,Analytics,North America,H. Patel,61300,Closed Won,1.0,2026-09-04,2026-11-22,True,True,61300,2026-11
+D100338,Enterprise,Automation,APAC,F. Lindqvist,382300,Closed Lost,0.0,2026-09-04,2026-11-28,True,False,0,2026-11
+D100764,SMB,Automation,EMEA,D. Novak,6800,Prospecting,0.1,2026-09-04,2027-04-11,False,False,680,2027-04
+D100576,SMB,Core Platform,EMEA,A. Rivera,14100,Qualification,0.25,2026-09-04,2027-03-02,False,False,3525,2027-03
+D100024,SMB,Analytics,North America,D. Novak,8000,Proposal,0.45,2026-09-05,2027-02-08,False,False,3600,2027-02
+D100026,Mid-Market,Analytics,North America,B. Chen,38700,Closed Lost,0.0,2026-09-05,2026-11-05,True,False,0,2026-11
+D100648,SMB,Core Platform,North America,C. Okafor,15700,Proposal,0.45,2026-09-05,2027-01-13,False,False,7065,2027-01
+D100217,Enterprise,Core Platform,EMEA,C. Okafor,165900,Prospecting,0.1,2026-09-05,2027-03-30,False,False,16590,2027-03
+D100334,Enterprise,Core Platform,North America,H. Patel,126900,Proposal,0.45,2026-09-06,2026-12-20,False,False,57105,2026-12
+D100012,SMB,Automation,EMEA,F. Lindqvist,6300,Closed Won,1.0,2026-09-07,2026-11-14,True,True,6300,2026-11
+D100138,SMB,Core Platform,APAC,H. Patel,14000,Closed Lost,0.0,2026-09-07,2026-11-17,True,False,0,2026-11
+D100748,SMB,Core Platform,North America,G. Mori,6500,Closed Won,1.0,2026-09-07,2026-10-16,True,True,6500,2026-10
+D100628,SMB,Core Platform,APAC,G. Mori,5100,Negotiation,0.7,2026-09-09,2026-12-16,False,False,3570,2026-12
+D100694,SMB,Automation,North America,F. Lindqvist,6200,Negotiation,0.7,2026-09-09,2026-12-12,False,False,4340,2026-12
+D100542,SMB,Automation,North America,H. Patel,8600,Prospecting,0.1,2026-09-09,2027-05-20,False,False,860,2027-05
+D100381,SMB,Analytics,North America,A. Rivera,21700,Negotiation,0.7,2026-09-09,2027-01-03,False,False,15190,2027-01
+D100734,Enterprise,Analytics,EMEA,G. Mori,101300,Negotiation,0.7,2026-09-10,2027-01-03,False,False,70910,2027-01
+D100623,Mid-Market,Analytics,EMEA,A. Rivera,15100,Closed Won,1.0,2026-09-10,2026-10-28,True,True,15100,2026-10
+D100081,Mid-Market,Core Platform,North America,C. Okafor,29000,Closed Lost,0.0,2026-09-10,2026-10-25,True,False,0,2026-10
+D100769,SMB,Core Platform,EMEA,A. Rivera,7100,Qualification,0.25,2026-09-11,2027-03-07,False,False,1775,2027-03
+D100637,SMB,Core Platform,North America,D. Novak,7100,Closed Lost,0.0,2026-09-11,2026-11-22,True,False,0,2026-11
+D100209,Mid-Market,Automation,EMEA,E. Haddad,16100,Closed Lost,0.0,2026-09-12,2026-11-30,True,False,0,2026-11
+D100688,SMB,Automation,APAC,A. Rivera,9500,Prospecting,0.1,2026-09-12,2027-05-20,False,False,950,2027-05
+D100757,SMB,Core Platform,North America,B. Chen,6700,Closed Won,1.0,2026-09-13,2026-10-20,True,True,6700,2026-10
+D100522,Enterprise,Analytics,EMEA,E. Haddad,248400,Negotiation,0.7,2026-09-14,2026-12-10,False,False,173880,2026-12
+D100527,SMB,Analytics,APAC,A. Rivera,10200,Prospecting,0.1,2026-09-17,2027-03-21,False,False,1020,2027-03
+D100164,SMB,Analytics,North America,F. Lindqvist,4600,Qualification,0.25,2026-09-18,2027-01-26,False,False,1150,2027-01
+D100200,SMB,Core Platform,North America,F. Lindqvist,7100,Prospecting,0.1,2026-09-20,2027-02-11,False,False,710,2027-02
+D100319,SMB,Analytics,North America,A. Rivera,13500,Closed Won,1.0,2026-09-20,2026-11-10,True,True,13500,2026-11
+D100258,Enterprise,Analytics,APAC,E. Haddad,140800,Prospecting,0.1,2026-09-20,2027-04-06,False,False,14080,2027-04
+D100464,SMB,Analytics,APAC,D. Novak,8000,Closed Lost,0.0,2026-09-21,2026-11-26,True,False,0,2026-11
+D100520,SMB,Automation,North America,H. Patel,12500,Closed Lost,0.0,2026-09-21,2026-11-11,True,False,0,2026-11
+D100767,Enterprise,Core Platform,APAC,A. Rivera,46800,Prospecting,0.1,2026-09-21,2027-03-08,False,False,4680,2027-03
+D100005,SMB,Automation,North America,H. Patel,6900,Closed Lost,0.0,2026-09-22,2026-11-15,True,False,0,2026-11
+D100068,Enterprise,Analytics,North America,F. Lindqvist,156300,Prospecting,0.1,2026-09-22,2027-05-13,False,False,15630,2027-05
+D100236,Mid-Market,Automation,North America,H. Patel,27400,Closed Lost,0.0,2026-09-23,2026-10-16,True,False,0,2026-10
+D100182,Mid-Market,Core Platform,EMEA,A. Rivera,37500,Qualification,0.25,2026-09-23,2027-01-25,False,False,9375,2027-01
+D100119,SMB,Analytics,APAC,A. Rivera,14700,Closed Lost,0.0,2026-09-24,2026-10-19,True,False,0,2026-10
+D100083,Enterprise,Automation,EMEA,G. Mori,270800,Qualification,0.25,2026-09-25,2027-01-20,False,False,67700,2027-01
+D100230,Enterprise,Analytics,APAC,A. Rivera,140100,Closed Lost,0.0,2026-09-25,2026-11-19,True,False,0,2026-11
+D100220,Mid-Market,Core Platform,EMEA,A. Rivera,66900,Qualification,0.25,2026-09-25,2027-03-01,False,False,16725,2027-03
+D100433,SMB,Automation,EMEA,A. Rivera,9900,Prospecting,0.1,2026-09-25,2027-01-30,False,False,990,2027-01
+D100677,Mid-Market,Core Platform,North America,E. Haddad,32000,Qualification,0.25,2026-09-26,2027-02-07,False,False,8000,2027-02
+D100690,Mid-Market,Analytics,North America,A. Rivera,59900,Negotiation,0.7,2026-09-28,2026-12-15,False,False,41930,2026-12
+D100412,Enterprise,Core Platform,EMEA,C. Okafor,124700,Prospecting,0.1,2026-09-28,2027-02-10,False,False,12470,2027-02
+D100102,Mid-Market,Automation,EMEA,B. Chen,75800,Closed Lost,0.0,2026-09-28,2026-11-09,True,False,0,2026-11
+D100272,Enterprise,Analytics,North America,H. Patel,253100,Proposal,0.45,2026-09-28,2026-12-31,False,False,113895,2026-12
+D100094,Mid-Market,Core Platform,North America,H. Patel,54800,Prospecting,0.1,2026-09-30,2027-03-25,False,False,5480,2027-03
+D100506,Mid-Market,Automation,North America,C. Okafor,17100,Prospecting,0.1,2026-09-30,2027-03-27,False,False,1710,2027-03
+D100268,Enterprise,Core Platform,EMEA,A. Rivera,285500,Proposal,0.45,2026-09-30,2027-01-24,False,False,128475,2027-01
+D100585,SMB,Core Platform,APAC,E. Haddad,7300,Prospecting,0.1,2026-10-01,2027-04-07,False,False,730,2027-04
+D100010,Mid-Market,Automation,EMEA,C. Okafor,27500,Closed Lost,0.0,2026-10-02,2026-11-02,True,False,0,2026-11
+D100617,Mid-Market,Automation,North America,E. Haddad,39300,Prospecting,0.1,2026-10-03,2027-04-08,False,False,3930,2027-04
+D100019,SMB,Automation,North America,F. Lindqvist,11600,Closed Won,1.0,2026-10-03,2026-11-22,True,True,11600,2026-11
+D100297,SMB,Automation,EMEA,G. Mori,5700,Proposal,0.45,2026-10-04,2026-12-30,False,False,2565,2026-12
+D100646,Enterprise,Analytics,North America,F. Lindqvist,182900,Prospecting,0.1,2026-10-04,2027-05-18,False,False,18290,2027-05
+D100118,Mid-Market,Analytics,EMEA,B. Chen,22500,Negotiation,0.7,2026-10-05,2026-12-19,False,False,15750,2026-12
+D100785,Mid-Market,Automation,APAC,C. Okafor,21700,Negotiation,0.7,2026-10-05,2026-12-08,False,False,15190,2026-12
+D100072,SMB,Core Platform,North America,G. Mori,10300,Closed Lost,0.0,2026-10-05,2026-11-15,True,False,0,2026-11
+D100458,SMB,Analytics,North America,A. Rivera,15800,Qualification,0.25,2026-10-05,2027-02-01,False,False,3950,2027-02
+D100235,SMB,Core Platform,APAC,A. Rivera,6700,Proposal,0.45,2026-10-06,2026-12-25,False,False,3015,2026-12
+D100399,Mid-Market,Core Platform,North America,F. Lindqvist,35600,Qualification,0.25,2026-10-07,2027-01-29,False,False,8900,2027-01
+D100605,SMB,Automation,EMEA,D. Novak,9000,Negotiation,0.7,2026-10-07,2027-01-12,False,False,6300,2027-01
+D100627,Enterprise,Automation,North America,B. Chen,191300,Closed Lost,0.0,2026-10-07,2026-11-30,True,False,0,2026-11
+D100708,Mid-Market,Core Platform,APAC,G. Mori,16000,Proposal,0.45,2026-10-07,2027-01-30,False,False,7200,2027-01
+D100420,SMB,Core Platform,North America,F. Lindqvist,8600,Closed Lost,0.0,2026-10-08,2026-11-29,True,False,0,2026-11
+D100656,SMB,Automation,North America,B. Chen,20500,Qualification,0.25,2026-10-09,2027-02-07,False,False,5125,2027-02
+D100796,Enterprise,Automation,North America,E. Haddad,174700,Closed Lost,0.0,2026-10-09,2026-11-14,True,False,0,2026-11
+D100440,SMB,Core Platform,EMEA,C. Okafor,18700,Prospecting,0.1,2026-10-09,2027-03-17,False,False,1870,2027-03
+D100106,Mid-Market,Automation,EMEA,A. Rivera,43100,Negotiation,0.7,2026-10-11,2026-12-10,False,False,30170,2026-12
+D100196,SMB,Automation,EMEA,E. Haddad,3300,Prospecting,0.1,2026-10-11,2027-03-09,False,False,330,2027-03
+D100328,SMB,Core Platform,North America,A. Rivera,6400,Prospecting,0.1,2026-10-11,2027-03-28,False,False,640,2027-03
+D100763,Enterprise,Core Platform,North America,B. Chen,120700,Prospecting,0.1,2026-10-11,2027-04-05,False,False,12070,2027-04
+D100693,Mid-Market,Automation,North America,G. Mori,60700,Prospecting,0.1,2026-10-12,2027-05-20,False,False,6070,2027-05
+D100089,Mid-Market,Core Platform,EMEA,H. Patel,43700,Prospecting,0.1,2026-10-12,2027-03-18,False,False,4370,2027-03
+D100702,Enterprise,Analytics,APAC,E. Haddad,162700,Proposal,0.45,2026-10-12,2027-02-08,False,False,73215,2027-02
+D100312,Mid-Market,Core Platform,EMEA,C. Okafor,70800,Qualification,0.25,2026-10-13,2027-02-14,False,False,17700,2027-02
+D100244,SMB,Automation,North America,C. Okafor,6100,Qualification,0.25,2026-10-13,2027-03-08,False,False,1525,2027-03
+D100124,Enterprise,Analytics,North America,G. Mori,31400,Closed Lost,0.0,2026-10-13,2026-10-31,True,False,0,2026-10
+D100638,SMB,Analytics,EMEA,E. Haddad,7300,Qualification,0.25,2026-10-13,2026-12-31,False,False,1825,2026-12
+D100331,Mid-Market,Analytics,North America,C. Okafor,32300,Qualification,0.25,2026-10-13,2027-01-08,False,False,8075,2027-01
+D100287,Mid-Market,Analytics,North America,G. Mori,57300,Negotiation,0.7,2026-10-14,2026-12-17,False,False,40110,2026-12
+D100373,Mid-Market,Analytics,APAC,G. Mori,81800,Proposal,0.45,2026-10-14,2027-02-06,False,False,36810,2027-02
+D100150,SMB,Automation,EMEA,C. Okafor,16700,Proposal,0.45,2026-10-14,2027-01-24,False,False,7515,2027-01
+D100148,Mid-Market,Automation,North America,G. Mori,22200,Qualification,0.25,2026-10-15,2027-03-09,False,False,5550,2027-03
+D100038,Mid-Market,Core Platform,North America,C. Okafor,48900,Qualification,0.25,2026-10-15,2027-03-22,False,False,12225,2027-03
+D100128,Enterprise,Analytics,North America,E. Haddad,81700,Prospecting,0.1,2026-10-15,2027-03-05,False,False,8170,2027-03
+D100021,Mid-Market,Core Platform,North America,A. Rivera,40700,Qualification,0.25,2026-10-15,2027-02-13,False,False,10175,2027-02
+D100014,Mid-Market,Core Platform,North America,C. Okafor,63900,Proposal,0.45,2026-10-15,2027-02-07,False,False,28755,2027-02
+D100753,Mid-Market,Analytics,APAC,G. Mori,31900,Prospecting,0.1,2026-10-16,2027-03-26,False,False,3190,2027-03
+D100539,SMB,Analytics,EMEA,G. Mori,14700,Prospecting,0.1,2026-10-16,2027-03-28,False,False,1470,2027-03
+D100278,SMB,Automation,North America,F. Lindqvist,7200,Negotiation,0.7,2026-10-17,2026-12-15,False,False,5040,2026-12
+D100574,SMB,Core Platform,EMEA,F. Lindqvist,17100,Closed Lost,0.0,2026-10-18,2026-11-24,True,False,0,2026-11
+D100050,Enterprise,Core Platform,North America,C. Okafor,284800,Prospecting,0.1,2026-10-19,2027-02-11,False,False,28480,2027-02
+D100039,SMB,Core Platform,North America,C. Okafor,6100,Closed Won,1.0,2026-10-21,2026-11-22,True,True,6100,2026-11
+D100724,Enterprise,Automation,North America,C. Okafor,234400,Negotiation,0.7,2026-10-21,2027-01-11,False,False,164080,2027-01
+D100253,Mid-Market,Core Platform,APAC,C. Okafor,32600,Closed Won,1.0,2026-10-21,2026-11-06,True,True,32600,2026-11
+D100647,Mid-Market,Core Platform,EMEA,A. Rivera,22900,Qualification,0.25,2026-10-21,2027-03-12,False,False,5725,2027-03
+D100170,Mid-Market,Analytics,North America,C. Okafor,34500,Prospecting,0.1,2026-10-21,2027-05-13,False,False,3450,2027-05
+D100013,SMB,Automation,North America,D. Novak,7100,Prospecting,0.1,2026-10-22,2027-04-20,False,False,710,2027-04
+D100603,SMB,Analytics,EMEA,G. Mori,9700,Negotiation,0.7,2026-10-23,2026-12-26,False,False,6790,2026-12
+D100345,SMB,Core Platform,North America,E. Haddad,15900,Prospecting,0.1,2026-10-23,2027-05-13,False,False,1590,2027-05
+D100595,Mid-Market,Automation,North America,A. Rivera,38100,Closed Lost,0.0,2026-10-23,2026-11-16,True,False,0,2026-11
+D100396,SMB,Analytics,North America,C. Okafor,22500,Closed Lost,0.0,2026-10-23,2026-11-20,True,False,0,2026-11
+D100237,SMB,Core Platform,EMEA,A. Rivera,5200,Prospecting,0.1,2026-10-25,2027-02-10,False,False,520,2027-02
+D100109,SMB,Core Platform,APAC,C. Okafor,11500,Closed Lost,0.0,2026-10-25,2026-11-14,True,False,0,2026-11
+D100438,SMB,Automation,North America,C. Okafor,16800,Qualification,0.25,2026-10-26,2027-01-03,False,False,4200,2027-01
+D100063,SMB,Analytics,APAC,E. Haddad,12800,Qualification,0.25,2026-10-26,2027-03-13,False,False,3200,2027-03
+D100116,SMB,Analytics,EMEA,A. Rivera,9300,Closed Won,1.0,2026-10-26,2026-11-25,True,True,9300,2026-11
+D100369,SMB,Core Platform,North America,E. Haddad,3500,Prospecting,0.1,2026-10-26,2027-02-12,False,False,350,2027-02
+D100185,SMB,Core Platform,North America,E. Haddad,6600,Prospecting,0.1,2026-10-26,2027-02-21,False,False,660,2027-02
+D100017,Enterprise,Analytics,EMEA,B. Chen,117600,Negotiation,0.7,2026-10-27,2027-01-13,False,False,82320,2027-01
+D100186,Mid-Market,Core Platform,EMEA,C. Okafor,42000,Closed Lost,0.0,2026-10-28,2026-11-12,True,False,0,2026-11
+D100480,Mid-Market,Automation,EMEA,D. Novak,73800,Closed Lost,0.0,2026-10-29,2026-11-27,True,False,0,2026-11
+D100117,SMB,Analytics,North America,B. Chen,8300,Proposal,0.45,2026-10-29,2026-12-31,False,False,3735,2026-12
+D100204,Enterprise,Core Platform,North America,C. Okafor,73700,Qualification,0.25,2026-10-29,2027-01-24,False,False,18425,2027-01
+D100127,Enterprise,Analytics,EMEA,A. Rivera,158400,Qualification,0.25,2026-10-30,2026-12-31,False,False,39600,2026-12
+D100737,Mid-Market,Automation,EMEA,C. Okafor,27600,Proposal,0.45,2026-10-31,2026-12-28,False,False,12420,2026-12
+D100403,Enterprise,Analytics,APAC,H. Patel,207500,Proposal,0.45,2026-10-31,2027-02-09,False,False,93375,2027-02
+D100062,SMB,Core Platform,North America,F. Lindqvist,4700,Proposal,0.45,2026-10-31,2026-12-31,False,False,2115,2026-12
+D100187,Enterprise,Core Platform,North America,B. Chen,222600,Prospecting,0.1,2026-11-01,2027-02-03,False,False,22260,2027-02
+D100158,SMB,Analytics,EMEA,B. Chen,9500,Negotiation,0.7,2026-11-01,2026-12-13,False,False,6650,2026-12
+D100514,Mid-Market,Automation,North America,H. Patel,31900,Prospecting,0.1,2026-11-02,2027-03-14,False,False,3190,2027-03
+D100468,Enterprise,Core Platform,North America,H. Patel,43600,Closed Lost,0.0,2026-11-03,2026-11-20,True,False,0,2026-11
+D100071,Mid-Market,Analytics,North America,G. Mori,15100,Prospecting,0.1,2026-11-03,2027-02-18,False,False,1510,2027-02
+D100216,Enterprise,Core Platform,EMEA,D. Novak,84200,Negotiation,0.7,2026-11-03,2026-12-07,False,False,58940,2026-12
+D100346,SMB,Core Platform,North America,A. Rivera,9100,Closed Lost,0.0,2026-11-04,2026-11-28,True,False,0,2026-11
+D100419,SMB,Analytics,North America,A. Rivera,25300,Qualification,0.25,2026-11-04,2027-03-04,False,False,6325,2027-03
+D100674,SMB,Core Platform,APAC,G. Mori,14500,Qualification,0.25,2026-11-04,2027-01-22,False,False,3625,2027-01
+D100343,SMB,Core Platform,North America,C. Okafor,6400,Proposal,0.45,2026-11-05,2027-01-04,False,False,2880,2027-01
+D100709,Mid-Market,Analytics,APAC,D. Novak,38100,Prospecting,0.1,2026-11-05,2027-03-15,False,False,3810,2027-03
+D100169,SMB,Core Platform,North America,F. Lindqvist,35700,Proposal,0.45,2026-11-06,2027-02-04,False,False,16065,2027-02
+D100586,Enterprise,Core Platform,North America,B. Chen,325900,Prospecting,0.1,2026-11-06,2027-04-18,False,False,32590,2027-04
+D100075,Mid-Market,Automation,North America,A. Rivera,15500,Proposal,0.45,2026-11-06,2027-01-24,False,False,6975,2027-01
+D100482,SMB,Core Platform,EMEA,G. Mori,26000,Prospecting,0.1,2026-11-06,2027-03-12,False,False,2600,2027-03
+D100351,Enterprise,Analytics,North America,E. Haddad,326900,Closed Lost,0.0,2026-11-07,2026-11-19,True,False,0,2026-11
+D100210,SMB,Core Platform,APAC,B. Chen,10300,Prospecting,0.1,2026-11-07,2027-03-12,False,False,1030,2027-03
+D100388,Enterprise,Core Platform,North America,C. Okafor,70900,Closed Lost,0.0,2026-11-08,2026-11-15,True,False,0,2026-11
+D100384,Mid-Market,Analytics,EMEA,D. Novak,21200,Qualification,0.25,2026-11-08,2027-03-23,False,False,5300,2027-03
+D100181,SMB,Analytics,North America,C. Okafor,11600,Prospecting,0.1,2026-11-08,2027-03-26,False,False,1160,2027-03
+D100163,Enterprise,Analytics,North America,B. Chen,85600,Prospecting,0.1,2026-11-09,2027-02-09,False,False,8560,2027-02
+D100080,SMB,Automation,North America,H. Patel,8500,Closed Lost,0.0,2026-11-09,2026-11-24,True,False,0,2026-11
+D100732,Enterprise,Core Platform,EMEA,G. Mori,197400,Qualification,0.25,2026-11-10,2027-03-12,False,False,49350,2027-03
+D100387,SMB,Core Platform,EMEA,A. Rivera,6500,Qualification,0.25,2026-11-11,2027-01-20,False,False,1625,2027-01
+D100377,Mid-Market,Analytics,APAC,C. Okafor,27800,Prospecting,0.1,2026-11-12,2027-01-15,False,False,2780,2027-01
+D100611,SMB,Automation,North America,C. Okafor,6200,Prospecting,0.1,2026-11-14,2027-01-30,False,False,620,2027-01
+D100161,SMB,Analytics,North America,D. Novak,6000,Prospecting,0.1,2026-11-14,2027-02-07,False,False,600,2027-02
+D100358,Mid-Market,Analytics,EMEA,F. Lindqvist,34500,Prospecting,0.1,2026-11-14,2027-02-05,False,False,3450,2027-02
+D100434,Enterprise,Automation,APAC,E. Haddad,183200,Prospecting,0.1,2026-11-15,2027-02-12,False,False,18320,2027-02
+D100710,SMB,Core Platform,North America,C. Okafor,8400,Closed Lost,0.0,2026-11-15,2026-11-24,True,False,0,2026-11
+D100069,Mid-Market,Automation,North America,A. Rivera,30800,Proposal,0.45,2026-11-16,2026-12-16,False,False,13860,2026-12
+D100739,Mid-Market,Core Platform,North America,E. Haddad,27500,Prospecting,0.1,2026-11-16,2027-04-05,False,False,2750,2027-04
+D100435,Mid-Market,Automation,North America,H. Patel,45100,Proposal,0.45,2026-11-17,2027-02-10,False,False,20295,2027-02
+D100660,Mid-Market,Core Platform,EMEA,G. Mori,85400,Closed Lost,0.0,2026-11-17,2026-11-29,True,False,0,2026-11
+D100059,Enterprise,Core Platform,APAC,E. Haddad,98900,Qualification,0.25,2026-11-18,2027-03-16,False,False,24725,2027-03
+D100255,SMB,Automation,North America,C. Okafor,7100,Proposal,0.45,2026-11-18,2026-12-21,False,False,3195,2026-12
+D100293,Enterprise,Automation,EMEA,A. Rivera,102800,Qualification,0.25,2026-11-18,2027-01-08,False,False,25700,2027-01
+D100126,Mid-Market,Automation,North America,A. Rivera,14600,Negotiation,0.7,2026-11-18,2026-12-11,False,False,10220,2026-12
+D100450,Enterprise,Core Platform,North America,G. Mori,76100,Qualification,0.25,2026-11-18,2027-03-17,False,False,19025,2027-03
+D100114,Enterprise,Analytics,North America,C. Okafor,288200,Prospecting,0.1,2026-11-19,2027-02-02,False,False,28820,2027-02
+D100113,SMB,Automation,North America,H. Patel,10000,Proposal,0.45,2026-11-19,2027-01-06,False,False,4500,2027-01
+D100457,Mid-Market,Automation,APAC,A. Rivera,30300,Negotiation,0.7,2026-11-19,2026-12-26,False,False,21210,2026-12
+D100251,SMB,Core Platform,EMEA,D. Novak,14300,Closed Won,1.0,2026-11-20,2026-11-24,True,True,14300,2026-11
+D100310,Mid-Market,Core Platform,North America,E. Haddad,27300,Negotiation,0.7,2026-11-20,2027-01-14,False,False,19110,2027-01
+D100466,SMB,Automation,APAC,G. Mori,3700,Negotiation,0.7,2026-11-20,2026-12-26,False,False,2590,2026-12
+D100122,Enterprise,Analytics,North America,H. Patel,98700,Prospecting,0.1,2026-11-21,2027-05-12,False,False,9870,2027-05
+D100560,Enterprise,Automation,North America,D. Novak,134800,Prospecting,0.1,2026-11-21,2027-02-11,False,False,13480,2027-02
+D100337,SMB,Analytics,EMEA,C. Okafor,2600,Prospecting,0.1,2026-11-21,2027-05-04,False,False,260,2027-05
+D100456,SMB,Automation,North America,E. Haddad,7700,Prospecting,0.1,2026-11-21,2027-02-01,False,False,770,2027-02
+D100165,Mid-Market,Automation,EMEA,F. Lindqvist,21900,Qualification,0.25,2026-11-22,2027-01-04,False,False,5475,2027-01
+D100614,Mid-Market,Core Platform,APAC,E. Haddad,20900,Proposal,0.45,2026-11-22,2026-12-24,False,False,9405,2026-12
+D100215,SMB,Core Platform,EMEA,H. Patel,9000,Qualification,0.25,2026-11-22,2027-01-23,False,False,2250,2027-01
+D100149,Enterprise,Automation,North America,D. Novak,185300,Negotiation,0.7,2026-11-22,2027-01-14,False,False,129710,2027-01
+D100256,SMB,Analytics,North America,C. Okafor,7500,Proposal,0.45,2026-11-23,2026-12-16,False,False,3375,2026-12
+D100467,SMB,Automation,North America,H. Patel,14500,Qualification,0.25,2026-11-24,2027-01-22,False,False,3625,2027-01
+D100442,SMB,Automation,North America,F. Lindqvist,8800,Negotiation,0.7,2026-11-24,2026-12-08,False,False,6160,2026-12
+D100776,SMB,Automation,North America,C. Okafor,21900,Proposal,0.45,2026-11-26,2026-12-19,False,False,9855,2026-12
+D100020,SMB,Core Platform,North America,B. Chen,8000,Qualification,0.25,2026-11-26,2027-03-08,False,False,2000,2027-03
+D100684,SMB,Automation,North America,E. Haddad,9200,Qualification,0.25,2026-11-26,2027-01-31,False,False,2300,2027-01
+D100076,Mid-Market,Core Platform,North America,H. Patel,34100,Proposal,0.45,2026-11-26,2027-01-12,False,False,15345,2027-01
+D100613,SMB,Core Platform,North America,E. Haddad,9900,Qualification,0.25,2026-11-26,2027-01-10,False,False,2475,2027-01
+D100191,Mid-Market,Automation,APAC,C. Okafor,23700,Qualification,0.25,2026-11-27,2027-03-24,False,False,5925,2027-03
+D100296,SMB,Analytics,APAC,D. Novak,20500,Qualification,0.25,2026-11-27,2027-03-06,False,False,5125,2027-03
+D100140,Mid-Market,Analytics,North America,F. Lindqvist,49600,Qualification,0.25,2026-11-28,2027-03-02,False,False,12400,2027-03
+D100303,Mid-Market,Core Platform,North America,A. Rivera,25600,Closed Lost,0.0,2026-11-28,2026-11-29,True,False,0,2026-11
+D100427,SMB,Automation,North America,D. Novak,10100,Prospecting,0.1,2026-11-29,2027-04-10,False,False,1010,2027-04
+D100475,Mid-Market,Analytics,APAC,C. Okafor,35600,Qualification,0.25,2026-11-29,2027-02-24,False,False,8900,2027-02
+D100754,SMB,Core Platform,APAC,B. Chen,12200,Closed Lost,0.0,2026-11-30,2026-11-30,True,False,0,2026-11
+D100070,Mid-Market,Automation,APAC,A. Rivera,98900,Qualification,0.25,2026-11-30,2027-03-14,False,False,24725,2027-03
+D100616,SMB,Analytics,EMEA,C. Okafor,12700,Proposal,0.45,2026-11-30,2026-12-16,False,False,5715,2026-12
+D100761,Enterprise,Automation,North America,G. Mori,128500,Negotiation,0.7,2026-11-30,2026-12-26,False,False,89950,2026-12
+D100290,SMB,Core Platform,North America,A. Rivera,3300,Qualification,0.25,2026-12-01,2027-02-11,False,False,825,2027-02
+D100455,Enterprise,Analytics,North America,A. Rivera,207500,Proposal,0.45,2026-12-01,2026-12-31,False,False,93375,2026-12
+D100555,Mid-Market,Analytics,EMEA,B. Chen,23400,Qualification,0.25,2026-12-01,2027-03-09,False,False,5850,2027-03
+D100533,SMB,Analytics,North America,G. Mori,10600,Prospecting,0.1,2026-12-01,2027-03-26,False,False,1060,2027-03
