@@ -185,6 +185,7 @@ h1 { font-size: 23px; margin: 0 0 3px; letter-spacing: .2px; }
 .card h2 { font-size: 15px; margin: 0 0 14px; font-weight: 650; }
 .card h2 .hint { font-size: 12px; font-weight: 400; color: #93a4bd; margin-left: 8px; }
 .grid2 { display: grid; grid-template-columns: 1.15fr 1fr; gap: 20px; }
+.grid2 > * { min-width: 0; }
 table { width: 100%; border-collapse: collapse; font-size: 13px; font-variant-numeric: tabular-nums; }
 th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid #1e2b45; vertical-align: top; }
 th { font-size: 11px; text-transform: uppercase; letter-spacing: .03em; color: #93a4bd; }
@@ -207,7 +208,8 @@ td.num, th.num { text-align: left; }
 .ctrl label { display: block; font-size: 12px; color: #93a4bd; margin-bottom: 9px; }
 .ctrl label b { color: #e7edf6; font-weight: 700; }
 input[type=range] { width: 100%; -webkit-appearance: none; appearance: none; height: 5px;
-  border-radius: 999px; background: #27374f; outline: none; }
+  border-radius: 999px; background: #27374f; outline: none; cursor: grab; }
+input[type=range]:active { cursor: grabbing; }
 input[type=range]::-webkit-slider-thumb { -webkit-appearance: none; appearance: none;
   width: 18px; height: 18px; border-radius: 50%; background: #38bdf8; cursor: pointer;
   border: 3px solid #0e1726; box-shadow: 0 0 0 1px #38bdf8; }
@@ -221,6 +223,11 @@ input[type=range]::-moz-range-thumb { width: 18px; height: 18px; border-radius: 
   border: 1px solid #33496e; border-radius: 8px; padding: 7px 10px; font-size: 12px;
   color: #e7edf6; box-shadow: 0 6px 20px rgba(0,0,0,.5); opacity: 0; transition: opacity .08s; white-space: nowrap; }
 .tip b { color: #93a4bd; font-weight: 600; }
+.tablewrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.tablewrap table { min-width: 460px; }
+.draghint { font-size: 10px; letter-spacing: .04em; text-transform: uppercase; color: #9fb4d4;
+  background: rgba(56,189,248,.10); border: 1px solid rgba(56,189,248,.3);
+  border-radius: 999px; padding: 2px 8px; margin-left: 8px; vertical-align: middle; white-space: nowrap; }
 @media (max-width: 860px) {
   .tiles { grid-template-columns: repeat(2,1fr); }
   .grid2 { grid-template-columns: 1fr; }
@@ -468,10 +475,11 @@ def run() -> str:
         '<div class="card sim"><h2>What-if simulator'
         f'<span class="hint">drag to re-forecast the next {fc["horizon_months"]} months, live</span></h2>'
         '<div class="controls">'
-        '<div class="ctrl"><label>Win-rate assumption <b id="winLbl">100% of historical</b></label>'
+        '<div class="ctrl"><label>Win-rate assumption <b id="winLbl">100% of historical</b>'
+        '<span class="draghint">drag &harr;</span></label>'
         '<input type="range" id="winSlider" min="50" max="150" value="100" step="5"></div>'
         '<div class="ctrl"><label>Plan growth target <b id="growLbl">'
-        f'{growth_default*100:.0f}%</b></label>'
+        f'{growth_default*100:.0f}%</b><span class="draghint">drag &harr;</span></label>'
         f'<input type="range" id="growSlider" min="0" max="40" value="{growth_default*100:.0f}" step="1"></div>'
         '<button class="reset" id="resetBtn">Reset</button>'
         '</div>'
@@ -508,7 +516,7 @@ def run() -> str:
         "<h1>AI FP&amp;A Pipeline-to-Forecast Engine</h1>"
         f"<div class='sub'>As of {var['asof']} &middot; forecast window {fc['forecast_window'][0]} to "
         f"{fc['forecast_window'][1]} &middot; plan at {growth_default*100:.0f}% growth on run-rate</div>"
-        "<div class='srcbadge'>Interactive &middot; synthetic data</div>"
+        "<div class='srcbadge'>Data source: Synthetic &middot; also runs live on Salesforce</div>"
         + tiles
         + simulator
         + "<div class='card'><h2>Bookings: history and forecast"
@@ -520,12 +528,12 @@ def run() -> str:
           f"{_waterfall(bridge)}"
           "<p class='foot'>Actual minus budget, decomposed into price, volume and mix. "
           "The three effects reconcile to the total variance.</p></div>"
-        + f"<div class='card'><h2>Variance by segment</h2>{_segment_table(pvm)}</div>"
+        + f"<div class='card'><h2>Variance by segment</h2><div class='tablewrap'>{_segment_table(pvm)}</div></div>"
         + "</div>"
-        + "<div class='card'><h2>Forecast vs plan by month</h2>"
+        + "<div class='card'><h2>Forecast vs plan by month</h2><div class='tablewrap'>"
           "<table><thead><tr><th>Month</th><th class='num'>Plan</th><th class='num'>Weighted</th>"
           "<th class='num'>Calibrated</th><th class='num'>Gap</th><th class='num'>Coverage</th></tr></thead>"
-          f"<tbody id='fvbBody'>{''.join(base_rows)}</tbody></table>"
+          f"<tbody id='fvbBody'>{''.join(base_rows)}</tbody></table></div>"
           "<p class='foot'>Coverage is the full open pipeline for the month divided by plan; "
           "below 2.0x is flagged as thin. Weighted uses CRM stage probabilities; calibrated "
           "re-weights by historical segment win rates.</p></div>"
